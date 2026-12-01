@@ -1,13 +1,9 @@
 {
- "updated": "2026-11-30T08:30:36.834Z",
- "failed": [],
+ "updated": "2026-12-01T02:16:07.031Z",
+ "failed": [
+  "grandprix"
+ ],
  "items": [
-  {
-   "title": "GP 4* Saint Lô : Rodrigo Sampaio Peixoto la tête dans les étoiles !",
-   "link": "https://www.leperon.fr/gp-4-saint-lo-rodrigo-sampaio-peixoto-la-tete-dans-les-etoiles/",
-   "date": 1795992726000,
-   "source": "eperon"
-  },
   {
    "title": "Daniel Deusser et Navarro van het Eelshof règnent décidément sur Madrid",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzNIQzVDSWpJREJQYW1UYTBHOHNuUlZJc2dEbTQzeGJJZzdqTDFMa3ZJYjRMWXNmOVAwbjZsRk9SVzJmVW1IWTVWQXNlV3FPUnMxWFlFTHhFejRJZkllNVM2M1V3YlZVX0hRS0kyUGxRZE13eXpZN1hnVlFoNUpDUEVlQzZha1NCMkNZeTUyUmZGMFhmUGR6SFZZeUs5d0dlZjd0ZjVZSzk?oc=5",
@@ -57,22 +53,28 @@
    "source": "grandprix"
   },
   {
-   "title": "Le million pour Kinobi Gin !",
-   "link": "https://www.leperon.fr/le-million-pour-kinobi-gin/",
-   "date": 1795774716000,
-   "source": "eperon"
-  },
-  {
    "title": "Arthur Le Vot est dans Riders Club, présenté par Kamel Boudra",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLWlMeHdtbkZzSW1JY3ZfZC11RUYzUGRlQlJPNHR1LTh3ZUxLUVhIX3QxMmJ5RUZfRS1HRmdiWnQ0SzVDZk9fLUZ1OWh0MmdFQXphTTFxTkxCbnB2MEVDTmExcUh2cHUyOHpoSTFMaXFfRzJRN0xIZkZjbXNfaFM2UERiWGV4cll0YTdIRWkzM2MtSzJXQThNeFBn?oc=5",
    "date": 1795766400000,
    "source": "grandprix"
   },
   {
-   "title": "La fédération irlandaise liquidée !",
-   "link": "https://www.leperon.fr/la-federation-irlandaise-liquidee/",
-   "date": 1795724491000,
-   "source": "eperon"
+   "title": "Indices 2026 : découvrez le calendrier de parution",
+   "link": "https://www.ifce.fr/ifce/indices/",
+   "date": 1795698006000,
+   "source": "ifce"
+  },
+  {
+   "title": "Le Mondial du Lion : un terrain d’expérimentation au service de la recherche et du développement",
+   "link": "https://www.ifce.fr/ifce/le-mondial-du-lion-un-terrain-dexperimentation-au-service-de-la-recherche-et-du-developpement/",
+   "date": 1795526577000,
+   "source": "ifce"
+  },
+  {
+   "title": "Les Passeurs : revivez les Jeux Olympiques à travers la mémoire du Cadre noir de Saumur",
+   "link": "https://www.ifce.fr/ifce/les-passeurs-revivez-les-jeux-olympiques-a-travers-la-memoire-du-cadre-noir-de-saumur/",
+   "date": 1795507219000,
+   "source": "ifce"
   },
   {
    "title": "L’IFCE lance un appel à communications pour les JSIE 2027",
@@ -81,28 +83,22 @@
    "source": "grandprix"
   },
   {
-   "title": "Herpèsvirus : appel à vigilance",
-   "link": "https://www.leperon.fr/herpesvirus-appel-a-vigilance/",
-   "date": 1795450462000,
-   "source": "eperon"
+   "title": "Élevage équin : un nouvel arrêté actualise l’agrément des organismes de sélection",
+   "link": "https://www.ifce.fr/ifce/elevage-equin-un-nouvel-arrete-actualise-lagrement-des-organismes-de-selection/",
+   "date": 1795431639000,
+   "source": "ifce"
   },
   {
-   "title": "Patricia Noyer, une vie dédiée au dressage",
-   "link": "https://www.leperon.fr/patricia-noyer-une-vie-dediee-au-dressage/",
-   "date": 1795171706000,
-   "source": "eperon"
+   "title": "Le centre équestre de demain : quelles évolutions à l’horizon 2035 ?",
+   "link": "https://www.ifce.fr/ifce/le-centre-equestre-de-demain-quelles-evolutions-a-lhorizon-2035/",
+   "date": 1795420810000,
+   "source": "ifce"
   },
   {
-   "title": "Vitorio du Montet, l’ultime obstacle",
-   "link": "https://www.leperon.fr/vitorio-du-montet-lultime-obstacle/",
-   "date": 1795109834000,
-   "source": "eperon"
-  },
-  {
-   "title": "CSO : Club Poney LANNILIS (29) - concours N° 2730119",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnVQT2FfeHlaWjFudnFJRTNvTnVIX2hJXzhLUXc4Q1BVcmdCRWdFX0x5NzNIR2RMTTB5eEVjTXhhXzNMLS1IdGtmYVlOMVNuT0FUVWRxNkxLOFBDUzFBZi1tZElMeUhkSW5UckpTR3dnNHE1aUtrMjFocE9zQkFGc1RSLTljUElKQzZnTA?oc=5",
-   "date": 1795100785000,
-   "source": "ffe"
+   "title": "Optimisez votre travail hivernal aux côtés des écuyers du Cadre noir",
+   "link": "https://www.ifce.fr/ifce/optimisez-votre-travail-hivernal-aux-cotes-des-ecuyers-du-cadre-noir/",
+   "date": 1795170567000,
+   "source": "ifce"
   },
   {
    "title": "Suivez le CSI 4* de Rouen en intégralité sur GRANDPRIX.tv",
@@ -111,28 +107,16 @@
    "source": "grandprix"
   },
   {
-   "title": "Gemini CL, premier clone de Gem Twist, est mort",
-   "link": "https://www.leperon.fr/gemini-cl-premier-clone-de-gem-twist-est-mort/",
-   "date": 1795035440000,
-   "source": "eperon"
-  },
-  {
    "title": "\"Cher Floridio\", avec Adeline Wirth-Negre",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LaFNBa040dmhfN0hLOG9pU1BkeFIzTWFGTzhTNFJfYjAwcHpZY0xLTWJ6Q2RFbUtUdC00VnZxTzF4NlZ3WDRVdWJkWFp2S2JnaklRSVFLM2E1UVBTNDVfT1c2U0lIVldERWdvOHdXaXZPZHROanE0eVp6bw?oc=5",
    "date": 1794902400000,
    "source": "grandprix"
   },
   {
-   "title": "Actualités",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmYzJrTVQySTdoeU9tazAyTXY3Z1Yzdk42djNycGNtX2VMMmhaZ056NnZvSDR5Rl9pWkpFdlRhd2Jnb29oZmJudmhFcXE?oc=5",
-   "date": 1794893664000,
-   "source": "ffe"
-  },
-  {
-   "title": "Fortjump du Beaumenil, la nouvelle pépite SF de Martin Fuchs",
-   "link": "https://www.leperon.fr/fortjump-du-beaumenil-la-nouvelle-pepite-sf-de-martin-fuchs/",
-   "date": 1794839133000,
-   "source": "eperon"
+   "title": "2026, année du Cheval de Feu : accompagner les politiques publiques au service de la filière équine",
+   "link": "https://www.ifce.fr/ifce/2026-annee-du-cheval-de-feu-accompagner-les-politiques-publiques-au-service-de-la-filiere-equine/",
+   "date": 1794837994000,
+   "source": "ifce"
   },
   {
    "title": "Nouvel épisode de SHOWTIME avec Olivier Perreau, présenté par Kamel Boudra",
@@ -147,34 +131,10 @@
    "source": "grandprix"
   },
   {
-   "title": "BOOST ACCUEIL FFE",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ294N2t1clNHQ3RRN1VBanVqaFQ3dzdpY2gwcWx4SkwtNElHQ1BWXzY1VUcwdmZDeXNXdUlTVzd0WU9LLVNibTlqaDRXcjUyVS1DZlkyN2tPZFZrUVNzdGFWT0k1anZQdUJ2cjVsWFl3MmRyeHl1VVNld1RoY2x0QWNSSlBIYTZ4cy00?oc=5",
-   "date": 1794748046000,
-   "source": "ffe"
-  },
-  {
-   "title": "Formation BOOST ACCUEIL FFE 2026-2027 - 17 DEC.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDA4bENPY0xad25VOTBuYnZIaC1yMkF5Z0xKZDdVamNGRFlUWGw3SDlLRnFBbDVjR1NUM0tlMHhpYzE5RE1Nb0VBWExFOXZ2TmZ1SlM0ODAtSl9Bbm9qQW5XRThWbUplTEtKSndaVjdMRjkxbWtydS1hT1BiZDh6di1za1dfbE9h?oc=5",
-   "date": 1794747864000,
-   "source": "ffe"
-  },
-  {
-   "title": "CSO : Amateur Prépa PLOUISY (22) - concours N° 202622033",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajFBZWJSMDN2c1c0VS1TUEE0UXdjcF81aFFIdzMtSDZMXy1lVGlLbDRhX1lnbVc2OGFTbEtGbnJQR2VJQkpMNXM3SHZoZHlsLTBmRHI1Tm8xdXUwd2t6czVrNmlhckthYzBjak0tWXpHVzlRYWlMRHREQkxWRUJ3MllGRkdQSF9IYjRieEtQckRCQQ?oc=5",
-   "date": 1794729600000,
-   "source": "ffe"
-  },
-  {
-   "title": "Officiels de compétition - mise à jour des grades au printemps 2027",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXduNjRVWW1yQ2hEOVVoeFlVaFhqbFE2Nzd2cDdxenl5OEtSUkdBbkpRcTZvSVRIWHdja2thMzAzOS1XT2w2MC1FcWhuUXdhcUlSbk5EUTk4ZzZ2a3VjSjRrX3p5c3QyX0ZJU0hGa0xqYmNnekhhQ1NicHFqaXdmVEdpSHpZdFZEQmZFOE9ta2syaVpYbWI0dXZuel9TWFZLNzU0?oc=5",
-   "date": 1794562623000,
-   "source": "ffe"
-  },
-  {
-   "title": "Poneyland de Luisant - L'EQUIPE CONCOURS",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90N0czSWZqS3RjNkZqa21NcEVqVlVpNW00cURad3AweEliUlh4Y0dOeERLY1hkbnd4d0hFREROQWdZU2kxRkNaZTlhOU9LRmF2VDNZ?oc=5",
-   "date": 1794410174000,
-   "source": "ffe"
+   "title": "Parlons Cheval : le podcast de l’IFCE célèbre son 100ᵉ épisode !",
+   "link": "https://www.ifce.fr/ifce/parlons-cheval-le-podcast-de-lifce-celebre-son-100%e1%b5%89-episode/",
+   "date": 1794814207000,
+   "source": "ifce"
   },
   {
    "title": "Michèle Blanchard, figure engagée du dressage français, s’est éteinte à 78 ans",
@@ -189,21 +149,15 @@
    "source": "grandprix"
   },
   {
-   "title": "Stage CSO enseignants à Landivisiau 2026",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUXFwaWZJOUt3MFZfem1DajZhUXVsVTBReGVCdHdGaW9namk4cVRMUUZOX0pMdk9SZmZiV3R0cGdkUmRma2tEQjlkUWJTSDBWWmlwNng4LTllREpVZ1NtZTQ3SXQ0Z25DcElfM0MybVE5QWw2bUN5amcwU2hlM0NvRVpn?oc=5",
-   "date": 1794184182000,
-   "source": "ffe"
+   "title": "Conditions hivernales : Comment les chevaux s’adaptent-ils au froid ?",
+   "link": "https://www.ifce.fr/ifce/conditions-hivernales-comment-les-chevaux-sadaptent-ils-au-froid/",
+   "date": 1794204948000,
+   "source": "ifce"
   },
   {
-   "title": "Barentin de Rampan, de Carentan à Dakar",
-   "link": "https://www.leperon.fr/barentin-de-rampan-de-carentan-a-dakar/",
-   "date": 1794065837000,
-   "source": "eperon"
-  },
-  {
-   "title": "Stage Dressage Cavaliers Jean Vésin 2027",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWtzSzZiazhZOEtTdnd2emt4WHhWUzRqY21pOVNpRWNXVUFqWUs0cGM3RkVrVERkeFhWVDI5Q2NVbUpFRzBKLWdjekxoaFU0dXBVUFZkbWxZbEVUaDVDX2I0Mk9zTTVLMWxLZVZZU2JUYmlLWmp5dTNTNzk5NXFTSFR3?oc=5",
-   "date": 1793885011000,
+   "title": "Qu'est-ce que le Concours de Saut d'Obstacles - CSO ? | Fédération Française d'Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE0zc1lRRlR5S1hzTndGRndBaHBidWNnUHdyZkctV0JsQWhDNnhYeV9lbV9XTjI3NEhobXVVaDJB?oc=5",
+   "date": 1793989568000,
    "source": "ffe"
   },
   {
@@ -211,6 +165,12 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVFybmxJU1FWQzhHTFZmVUhHZVpfRmtVQnh0QnJtM0piTGphdHJfd21WWUZOdUNhRC00d3pIN09MQmtic3p4bV9GQlBtbUhtdWRpZUFGVWNYMnVHeUcwYmVQWExMdkh3U2xpd0JwV0ZPeUhtV1lvQzJwQzZHOXVlWkhROWVyY3dDSlBLZnBRYnpoanlWQndOMlpLRlNfUF8tb1E?oc=5",
    "date": 1793865600000,
    "source": "grandprix"
+  },
+  {
+   "title": "Equita Lyon 2026 : une édition riche en rencontres et en échanges pour l’IFCE",
+   "link": "https://www.ifce.fr/ifce/equita-lyon-2026-retour-sur-la-presence-de-lifce/",
+   "date": 1793809006000,
+   "source": "ifce"
   },
   {
    "title": "GRANDPRIX dévoile des extraits du livre de Grégory Cottard",
@@ -231,52 +191,136 @@
    "source": "grandprix"
   },
   {
-   "title": "CSO : Club Préparatoire loudeac (22) - concours N° 2727576",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQWgtNmYwMmlhS0tNVmZwODY5LXQ0Q2UwTy0zeUdqclFGMml0RGUyWWI4b1RaTU9QSXhoM2E0Q25VYV8yNG1MWUctQVpOWXJiUVlXdG5uN1NhNF9YSW55bFNRYW43U3RVNzFWdEZZMTI1SVJEc09LcVVwM0hnaHhMT1BEMkFqSVhYYWZ4TlhPTkdOZVFW?oc=5",
-   "date": 1793631998000,
-   "source": "ffe"
-  },
-  {
-   "title": "Equita Lyon – Coupe du Monde : Le Coultre de Muze et Julien Epaillard affolent les compteurs !",
-   "link": "https://www.leperon.fr/equita-lyon-coupe-du-monde-le-coultre-de-muze-et-julien-epaillard-affolent-les-compteurs/",
-   "date": 1793561926000,
+   "title": "Abonnez-vous",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40OVRBLThiT25BbWdIcE1ZNmpFaHVuUnV6ZU1LSC00TjVuUWVXLXZ3RVR0ZlA1WnJENTUwWFI3dGhvRWdyT3VJSE9GWDI?oc=5",
+   "date": 1792652400000,
    "source": "eperon"
   },
   {
-   "title": "JERICHO DU LAGON",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3NSN0c5MnRranV1dFp4Z0FBQkhieGg4aTRmUWJvZnlwV2x4bnV6RUVSX0JZcVB3R3RSTC0tdE84ZDNCdnpkN1Jzajc2SUEyMjkwbUUzM01Kcm8tcGRnNk1zOFllYVozWkV0OEl6ZlpiTDJBR3NSbC1LSUNya21OYlc1cEZCTWdhaFA4?oc=5",
-   "date": 1771457530000,
-   "source": "ifce"
+   "title": "Championnat de France des Foals SF : la Finistérienne Quiesa Rose D Chaumes intraitable !",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1VJZHNHNV9PNmZZTUlXZmowRy1jWEQ3TGJPdnFsLVQ5RXdXZkVjcDgxUVpGeFVmMW96Qjl6TGt1ZXhWdy1KM1AxSXA4ZVRYV0JRVjh4R2FpOXVTTHA4TEUwdC0xNjdhM21rRVh2MXc0UGxCWGRzOVA3OTFCNHVrcGx5aFlNZThqZ1NDWnY1MHRjWEtlRVhpbHdKZXhHLWE2YWVoWGtjdW01QTNoUVE?oc=5",
+   "date": 1790492400000,
+   "source": "eperon"
   },
   {
-   "title": "Gestion des prairies pour optimiser les surfaces",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWRqYjN4U29KVzVkTHpMY3diaWhYSGs0bGtRX1pzNmZUVVlzUjBiRWtqaTdGNGYxUV8zb0MwOV9pTHpCaFJpNEFKbmx2X3lWdTNxaWlmeWdRQUM4eFRuRml6YlNpOHpsZkZGWndMcERVT1NWSTdBVTZTTFlpZjVFZXREY0ZHUDVGUTBpZnk4ZzI2b1pHT2p0aTRwYVQzX04yazc2dE84TVJjb2ZaSHZGdms0YjE2MFYtZFBjWE1adzdneWxHajdhTw?oc=5",
-   "date": 1770364800000,
-   "source": "ifce"
+   "title": "Aachen 2026 – Saut d’obstacles : les 25 finalistes acceptés à l’inspection",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmdTbnZVcE01ck5sUnhJZHB3dmFXenpLZ3RyZktSQTFzcDFPWUhnQkJvUUFhQU93ZDV3SV9XRkhCemdfM1NfV3VsejhyQ0c3WlU2TkZhVFA4aW5PMWRwb01rTG9OVTVVaUJVX0U1RUtZVXcxQ2hnSHJ4Q0lJTlJEMjVlSXUtNFBIQkRSUDctLXJ3cXA1dFpR?oc=5",
+   "date": 1787382000000,
+   "source": "eperon"
   },
   {
-   "title": "Quatre vidéos de Medical Training disponibles sur Youtube",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeDlwMlJ6NUJnV2VlM3JjRUgtcGo0OElhbWhJczlWX1VfSlVBYi1xaVBwRDQwT2hqVlY0U0FtTHNmeVR2dkwwWU1wMlBqWTVtc20wbVNuZi1lWEF4eXJwbDh6dk9xTmptaTJMZ1VURzVYYXJYb2lkTF92Q29oX2pVSHU0bzg?oc=5",
-   "date": 1768291200000,
-   "source": "ifce"
+   "title": "Incendies : le Grand Parquet mobilisé pour les sinistrés",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVmaE9XSE9DamNXQ2ZZckJvbDdHWHpSMUdyTTFFaVhhSXJpby1mRzVSQlkwOWdVZ2pWZGxVUFV3WmdiQWFzZzhjLVBuQTlTN2lPWkxiMC1RYzYyNFdzcGNLWmFsMktmNHF4eU9YVXItOGx2YkhmVDJJRW9sWGZHSm9UU3k?oc=5",
+   "date": 1783926000000,
+   "source": "eperon"
   },
   {
-   "title": "CHAITANA DES CHAISES",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEZsTWVYalhob2Ruc243d1JGdXpQdEJ6MGlZRnhBaEJPMjhkdkhaUnRfbm1xNFVNZkZnVlZfUHJCN0xsMURwSVpGdmRZVjhrTWxQUzZTTFk5TEZSdjcwWUNtUEhtVmNnOTlMMUU0Zm1SN1VKVjZkWHdnSzhTazVidW1ma2R5SEhiQTBHTzFFcUUyUTZ1?oc=5",
-   "date": 1763600895000,
-   "source": "ifce"
+   "title": "Vigo Cécé disponible en ICSI",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcVlCbElvWVVkbVBOV0pEc2RJU3diWm9vQmhqdE9TdDZqZXU0bVY0RjVaZUVsMkE1ZGVtVUFHRjEzZVhDbmZjSUdUWHkwdndBS2ljb0hOQThZRG9RNUwwNnpR?oc=5",
+   "date": 1781852400000,
+   "source": "eperon"
   },
   {
-   "title": "J'ARRIVE",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS096eEV4ZklJUjdfTUFsZ2xxb1pUMTczY2tiOVg1Y0JVMEJiX1BWUkZHdGI2WnJmVTN1c0U0VTFGNnpNbDFpenRsQXpyMzNycG5kRVpWTjhYZjB5X29wYVlzTHRfWlBvaGMxRlZFY2hKZmxVQWtZRER4NDVtV0NIMWtB?oc=5",
-   "date": 1762596485000,
-   "source": "ifce"
+   "title": "Championnat Pro Elite : sur un hard rock, Julien Epaillard et son ‘Queen’",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa01MVzdtbHdWWVpMazVlb0laMkRjQzduMWMwOEVpSVpzUG44UWZaSWU2M0ZCVXg4WHFjcDdhbWh1dVc5cnM0M1h3cDBUdGVDckxnTnZHNGJxdkwxZHBEZDZfTC1nSzNVWnkwLWg4enBHRXkyRngzWWJVS1doVF9VLVBRSVVhTUpISjJLRlZHZjFCbFFlZU9n?oc=5",
+   "date": 1777100400000,
+   "source": "eperon"
   },
   {
-   "title": "Le Pôle de formation IFCE – Cadre noir de Saumur",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDIteExjZlN6VlRnajBaT09mb3RFY0E4ZXFfbWxZY092Ql94Z1BFVGRBd0hSRXk3OXpoYU1FeXUwZ2JvUkJDMThCODF0aTNfYUFUZUk4NllEQmJ6UHkzbW9BMzFVZDhjYjJTMXg0UENENGQxZUJoMDhSZGc1S2pmWXBWLS01RDVrcEpxTHA4bkpqYng5U0FEX3NPMlFTMjJqZGxEUU5ZUEJFSG9ZZnJkRkdB?oc=5",
-   "date": 1702917740000,
-   "source": "ifce"
+   "title": "Référencement Etalons 2026 : le listing complet",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQ1E2M19mOTBGcmJWWjhNckdnQ0RqS2dsR2c1Z04ySXNUcWc4UG9HSk1QVzhJMHRySTRsb0x5ckVDREFscGFpT1RfUWlmcHlOMTlUeWZLdVlXeDFWa0I1dk85d1dsSVN5NU50VmliWnAyU1o4QjZwcg?oc=5",
+   "date": 1771315200000,
+   "source": "eperon"
+  },
+  {
+   "title": "Salon des Etalons : votre guide du 20e anniversaire !",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12SXZROWpzTkVmd3lEY3RXSFhLbTRFdG1pOEtRaDJ0Y2ZSd05BeERiUzJ1eDN3TVNRZmtsbHh3M0VCSk9GamNYVWlUb2dvRXM0bHhpNWhCNVhudm43em9KQ01pV285enBBNF9KZzVnWlBTdmxzbG9pT1lYbi1sZw?oc=5",
+   "date": 1771228800000,
+   "source": "eperon"
+  },
+  {
+   "title": "Coupe du Monde de Bordeaux : la bonne étoile de Jessica Burke",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEhDQ1ZhaXdGdnpEWlpvX1BRZU1tTTVVdmNQcjZFanF5a0w3aWRzU3RzWWFjQzA1YS0tT2RhdjBVeUVYaEl3YWpyeGNJdnF0YllWdjltNmNLcU9WbkMzMFpVVk1wSnAxTUxPdVp2SHVIelQ4cGpjQXctVjdKU2ZDdkVuZlI4RVNMYWMw?oc=5",
+   "date": 1770451200000,
+   "source": "eperon"
+  },
+  {
+   "title": "Championnat Anglo-arabe 3 ans : nette domination des pouliches",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTcxa0VWQ0Y1RW50MTBDS0tvLWdZQkF4LTNoSDRvYUdmdGRoeXBQSS1GZXFuTTM0dVRVVVpjRU1oUmloZFRKNVBQa3J0elA3SmJpOGhGRUNiSzNCMW5OWmRJNzVfdHlHUGUxdEpzcW44d2poZTk5Ukh3U0JROWVvWHoxcnRaNzdIdV9yOQ?oc=5",
+   "date": 1763193600000,
+   "source": "eperon"
+  },
+  {
+   "title": "Championnat Anglo-arabe 2 ans : peu de candidats mais un renouveau génétique",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEc3WkROSDdfbTV5UFdEOVRUZnlfcGNGdVFjcnBWNkx3bWpkbGhfMUtLN2FENTBWQzVJV0NmT1RtSUVwZkgwRzdZdXZyZGtkWXg2WV92NnJmTmJrRXBEZkZUVE9vS1h4c0ZEZDJyYTU2cU9IMllVRlFXVHQ4ZE5rRE5lSE8tWlVZTFkzTFMzZGtmWmdRRXpGMGZfZnpHWUk?oc=5",
+   "date": 1763193600000,
+   "source": "eperon"
+  },
+  {
+   "title": "Equita Lyon sur son 31 !",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSzlBM0l2UXZ4TXVlcVhHdGxOU0JYYWVGcGVlcHJMYU5fMzFjdTBxSnFRTEh4T2FHZEJGcUtMQk9XVjUyZGZiQkhFeTIxRVY2bTZqZFhQQURWQQ?oc=5",
+   "date": 1761634800000,
+   "source": "eperon"
+  },
+  {
+   "title": "L’Eperon n°461 – Mai 2025",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAteFNUdTQzc0xKblg0NVhodVZQVko5dHU3NU5ENEVmNHczRWhrZVQyN2k2Rk1DbWkyZFZQcGNZWG1MVFo5TE1FS3FIVXRTelBwUUw4STRtTmk4ZHdpejd1enVUb0E?oc=5",
+   "date": 1752901909000,
+   "source": "eperon"
+  },
+  {
+   "title": "magazine Archives",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sVFRmeE1JRGpUdFh2LUpWOTN0Nm9iRjRIMWJvR2x3ZVVkdWI0dVQwbFFjZFFCckZzbktJYThhcTB2ZTlhaFZFOFlZaFlRYWl4NXR4eko3NA?oc=5",
+   "date": 1752218118000,
+   "source": "eperon"
+  },
+  {
+   "title": "Les démarches",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBNGYtOExQbmtqeUVXNmx3SGxzZWNBUjk3Z0Rob294dWd2MWtmbmFFTW5NVUVaWXpmbDBXaklyN256MmF3NDBYZjV1c3V1dw?oc=5",
+   "date": 1745487361000,
+   "source": "ffe"
+  },
+  {
+   "title": "Cheval - Les modalités FEI",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56b2VMbVI3cWJxd1BFSUwzVnFETHk3dnVfY2tMWHJpSjFrOUZzMnFSNHJkRlJQNGN0VmpqRXdxT0JaWUN2cjFDQXRyT0ViVGlQXzVEXzJxbjBrX2dC?oc=5",
+   "date": 1745482037000,
+   "source": "ffe"
+  },
+  {
+   "title": "Plan de monte : Elevage de Muria",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCTXU4OWtTcjBOUDAwWVJod2txeUZYQ0NEanJCSWx4OGQwX3dBQkRRSGFVWkVVZlYxamdxNkVoNWNTZVB1eExtRTgxWVhMZXlidVRBN04zMWZxRjdRSDNKM0c2eXc?oc=5",
+   "date": 1742281200000,
+   "source": "eperon"
+  },
+  {
+   "title": "Système FFE Compet Coupure Nocturne",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVHZNQWFiNE83YmtqREt2SXM0UlpLcnE5alY3LS13SVV6WG96dksxOGo3N0NseGsyVkhiQUF1dzhkbUdJTU1vVy00LWY?oc=5",
+   "date": 1740564084000,
+   "source": "ffe"
+  },
+  {
+   "title": "Abonnement 1 an",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuTXcyaFFiNHQ4THVUVFBZX2NkTkMwZ3pETHFNa01Kc29CY3FPTWZubHhvV1RIbXpvWmFmeC0zanNJMnN4eXVvalpsUkRHdU1ydFlLQXVaeHB6S2xF?oc=5",
+   "date": 1693385148000,
+   "source": "eperon"
+  },
+  {
+   "title": "Conditions générales de vente",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HaFdPNTd3bnlJa3E1MEVQT0o4bHFDTVB1STVrUDVVSFhDNjAtT2xKS29OMGFYckZweFlSUnplYV9FYkdUS1cwaGNYQWJfWE9PZURlMDk1WQ?oc=5",
+   "date": 1693384210000,
+   "source": "eperon"
+  },
+  {
+   "title": "Mentions légales",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rSlVtbXdDaE1NZFUxVWJha2hsOGV2aG95RmxkNU5oZ0ZnaVQ2UmNscUJNNHlTcVpXNXhUN0Q0NVFpZE1VTlctZ1g4U0FrV2R3V2c?oc=5",
+   "date": 1693384204000,
+   "source": "eperon"
+  },
+  {
+   "title": "Articles",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6bllRbGMxSUd4WUNTNWQycFoxT1RNQndYUFc2VTgxOFY0aldLdS0ta3dZdzdOdTM0S1k4WXgyRzM2M0N5aDVV?oc=5",
+   "date": 1693384190000,
+   "source": "eperon"
   },
   {
    "title": "Avantages licence FFE",
@@ -291,15 +335,27 @@
    "source": "ffe"
   },
   {
-   "title": "Centre d'Ogotaï - Édito",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE05NER1NW85U2FWYXRCMUdFNWd4LUVZQ29LM0hOeF9jWDE2UDBJZkFEZmdVQkNMaWR5UXpBNnpuY05KY2M?oc=5",
-   "date": 1651942587000,
+   "title": "Les Galops® de cavalier",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtZFN5Z1RjRlVXajFHOFBrckJYWE5KSlVLX2VIaG9Ba2hxY2gyQnJuNFF5b3pmLU94dmpaT1pvci12Z1hjM05JckZPUk9qMzVqNHo1U3p6bVkwM3VjaU9pVVRJWXROQjhLa2U5UVFvdHE4U1RRMFl2WEcyT3o?oc=5",
+   "date": 1666949703000,
    "source": "ffe"
   },
   {
-   "title": "Para-Équitation",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdnAxeTRiNEhLSVd1eGxQajZlWXJSa2pKTFROOUIxa1dpLWdtSHAyaG9UR3dwZ0N1cGVtXzI5ZEM1ejd6YXQwRW9pM3F4YzQ0blIw?oc=5",
-   "date": 1638273399000,
+   "title": "L'équicoaching : le cheval, partenaire de développement personnel au service du collectif, une offre évolutive pour les centres équestres",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3IzTGRMT0tUWUxjZW1UVWE0UkUwWlhoMFNuUkk2RF9xMnd1dGxQcjZ1S3ZYWkhaaUxWZkIxTC00WXVYc2kyTjltd0VVSzF0Q2dJV3ZncDVSZHdOd0NRRFNlSUJjcjllRmF0QVNLZnp4a3BsNE1uam4yZWkycVVobE0wVTNWS0ZpLVhlZ3VObXJpSXkzVGFrYnpja2hUYUtCMTQ3YTFSd0VDZ0tnUHZkNlBzeWEzVzdNMHJBUVhNNlhWZnBhWkE?oc=5",
+   "date": 1641196800000,
+   "source": "ffe"
+  },
+  {
+   "title": "Qu'est-ce que le Ride and Run ? | Fédération Française d'Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5maDRfUllnUmNKTHd2V293OC1ELWJQYVozRjdadTl0TGxRcjJEejJfSlhhQzFBazVpVUh2RTM0RENnM3NOSGJsYWtxYlY1bUtuMzhpaDZlYXRCV0h3LXdlRmh5cUI?oc=5",
+   "date": 1638358175000,
+   "source": "ffe"
+  },
+  {
+   "title": "Découvrez comment et pourquoi adhérer à la FFE | Fédération Française d'Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MSFA4djRwVlBncU1ON3J3UGRCWWwxdlhuZU9fdlZoVVNuME10QXlvX3VfS0psczRtVkw5YnBaUFgxcXFiNUUtZ2tjRVdVWWU4UTln?oc=5",
+   "date": 1638347410000,
    "source": "ffe"
   },
   {
@@ -312,6 +368,12 @@
    "title": "Qu'est-ce que le dressage ? | Fédération Française d'Équitation",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiMTM3ZDBkUkQxUTZuZTVmNzhfc1ppd3NCZEhSanM4cHBXMExWeVhyNWt5RmlieEFGVkF3aVo5eDR5RUdIT3pnb2pNR0dhU3FJZ0NyUjdWWWtrYm9ZRGdZ?oc=5",
    "date": 1638267720000,
+   "source": "ffe"
+  },
+  {
+   "title": "L'Hôtel Fédération Française d'Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjQ3lJWTVLUzR4V19UdzFrWFA3cWdNOWs2SExyQnpXcVduQTMwclkwY1dCU1UwRTFCM3E1bXZnT2FKVGxsYWNyNw?oc=5",
+   "date": 1638265461000,
    "source": "ffe"
   },
   {
@@ -333,88 +395,28 @@
    "source": "ffe"
   },
   {
-   "title": "DOLLAR DU ROUET",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc01xTm5xcmY1UDBRMWVsNjVaOG5fcEw0NWdfbGtVQ1FOVzlXaUtlSlVNQ3BZMHl2RG0yMXpIdG93amVCTEpMZTE0TkFOeldyUG9jNGJ2WXZvX2ZwYm5nVnNuRldUREtiNFdaXzUtejk2cVpZTGktU3E1NWNBemRIY0hLY0FZRkJJRV9tcTV3?oc=5",
-   "date": 1638219444000,
-   "source": "ifce"
+   "title": "Qu'est-ce que le mountain trail ? | Fédération Française d'Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTelNWMXprTHNBTlJUZ19rMi1oZ0JKNUlSb2hVeUN6RUpGVnI1UEVnWG5rZVp6akREZ3lOZ3BRZFNndXhObENNWVE2MFlmWEVGbEdOeEtCNVNJdUdDMUdncGhEOHZEUjg?oc=5",
+   "date": 1638263679000,
+   "source": "ffe"
   },
   {
-   "title": "Élaborer une ration alimentaire",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BQmlsdGJLX1ZEYzZjX0V4NDk1TG9QeEFMQ1hqaTNaU0oyUUlLdEpySDFsTTE2SjhVei14QzVTUUp2WHRIWXQ2SWFRQjdZaEhIcUZ3NDFVb0VhOS1nX1BGTy0tRTdybld6V1hqYUJyUQ?oc=5",
-   "date": 1599739337000,
-   "source": "ifce"
+   "title": "Accueil - L'Eperon",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1McVpPY3RfSEdCeHd0X0ZKb1NaRlBSTkQ2Q1JiSWhWNGVUQ2MwSEFSdXllSmROakxRMkRZ?oc=5",
+   "date": 1537209310000,
+   "source": "eperon"
   },
   {
-   "title": "Alimentation du cheval",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VEdLTkhjaF9yRk8wb3VYcXFLelFSeTlDcUtlT3NFc0w5MVUybUt4UDNSbGNJWDJKOWppbGk3QzlhOWdZZTQ3aUE3b21fZ3dvRGZoT2sta3VJc0hna3hoMlp6WnVwa1lXSmo0?oc=5",
-   "date": 1594339134000,
-   "source": "ifce"
+   "title": "ACCUEIL -",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE80ZjJGbnVXcGJVTEFXSXZiZ29yY2hReURLczdDbHhWcVN2NHRhbTdzQmxpVllrRjl5c1R6di1Ccw?oc=5",
+   "date": 1487285614000,
+   "source": "ffe"
   },
   {
-   "title": "Alimentation et bien-être du cheval",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2wxNmNnX3ZUMy1weW1GMHVzZkU3cVNQS1A4UFUybTV5MDVDY05qLVpmOVdxX2p2akJGUlFhOHhFUFFiR2dIWWlPYXAyaTdHTlZMdmowNlo3a1pVUFRjdXM4VUZGWHNEeXdOREJhTTNIajdvNVlmcGR0T29oeDZpNF9TX2NBZVRFM2lRQUozSFZaRmQ5eEFvODVXZ09uWDkxVllqM21uYi12dm13bzBzaDIyMU16UQ?oc=5",
-   "date": 1594337416000,
-   "source": "ifce"
-  },
-  {
-   "title": "La vente d'équidés",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM040QVdtZTc3aTZQbHR1SWRfdzhpU2oxRUJwNkF5azJadzhFdlM5Y3JDTF9tb1FmUi1GNkpGckFNdUVvMm9XM2FMM0RSVmE2QW5sOHo2Y3FEbnpraHhsUk90Wk9iYXRDWHY1WFB1dlNfeWVOM1ktNHB0N29uZ2tRVA?oc=5",
-   "date": 1594300346000,
-   "source": "ifce"
-  },
-  {
-   "title": "VERY STAR KERVEYER",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUJ2OHp3V3h6b0VpZWxMaFBoRWNiNmJDUUh0cTZyUTZjYkJ3LWQ5U29RQV9zTDduV2s0ZjBHcHRYYl9qaVdyYjN0dTVSZEM5d3pLSXk0SmNhWWVNT184bmQ2ZzFOTjZCV1VhZndyMHNLaXZyT3lfbmZpalVxT3pweEpNVWthdzEtYllHcVdBZFBoQQ?oc=5",
-   "date": 1575713051000,
-   "source": "ifce"
-  },
-  {
-   "title": "EUROCOMMERCE BERLIN (DEU) Alias BERLIN OU CASPAR",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeW5TZ01DMjBOdld0dWFrdWZaY2ZXall1RGtfQ1owVTZSUUduRjY2LUhGd2ljUFFfNEhlSVNHVXVmYU9RTE5oSlRWYnM5Zlgwb3NKZEhDazlsallnNWRwMExtSXhYLUcwU3VPaDUyY0syVVhLNDBCVzBmelR1alU4T3lRVXMzYmpCUnpLWnRJTFhMOTQ?oc=5",
-   "date": 1575372072000,
-   "source": "ifce"
-  },
-  {
-   "title": "Les Haras nationaux",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LVTdVS0JsNnZqajdBRXJyTkJrU1Z5MWtaNnRPYmlKMmZaNHVmekdTMmhacG1FblYyZS1VbElCV19tODBiMVBGeUZsTVE?oc=5",
-   "date": 1460980515000,
-   "source": "ifce"
-  },
-  {
-   "title": "Vérification d’une attestation de propriété",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVAxZkVXMG0yQXJBQTNTa05pbkxMX1ZfSU5EYTFGazc1b0FybmpGdlFoeTktamdfT0V6SjRkZnVOQ2hNMVpmd213cmV4bUVia0RPRlVQQU9oTkpjYzBCNHNFV0lTSWtEZndYdmZiRGRKR0ZJc1V5eWMzdjZaaWNRc2pQbXBabzh3a202Z0pRVGJaZElkcTBObkE5WTlfcy1Uc2pYaFcwUQ?oc=5",
-   "date": 1460894378000,
-   "source": "ifce"
-  },
-  {
-   "title": "Carte d’immatriculation & Propriété",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVhVV0VqS3JVbHZOcUxCUUZubThLNnFpbkMtUDQ3UmswVGkzcjVYcUFXVktWUFFPbjQzeWxFQWxNYVJhdXY2eEdJRE90dlptalF4LTNLSE1XOGMzZ0pPSV9BaVBtM0ZTczk3WUV1N1dZWFdtR2FrNm55MHVWYUx1TzFyQUtEYVotdUhMT3EwbTVZOGRRWUE?oc=5",
-   "date": 1460888442000,
-   "source": "ifce"
-  },
-  {
-   "title": "IFCE - Institut français du cheval et de l'équitation",
-   "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTFBYYzZiSE01VVdVNjVxRVhmd2JraF9kalV2QTc3SDQzZGhkUzFGOG13akZlSUtNenc?oc=5",
-   "date": 1460879627000,
-   "source": "ifce"
-  },
-  {
-   "title": "Registre d'élevage chez les équidés",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcjNFLUU3MDVJT0V4MVc4OFlQUlppT2tZTGdhaThHLWVQRmxkQkdBSEFZd3NjUDZmQjQtQW40Vl9Wd0RlcE5mSjNTWnZHV0xqMXEwRTlteU52VjFEWldlV2VOQjZJVlYtbWlPemVZSlZYTnlpeWt2TzFnUFRjMGR5QlhrRDE?oc=5",
-   "date": 1460876366000,
-   "source": "ifce"
-  },
-  {
-   "title": "Mon espace SIRE",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41WEhIbl9vdVdSemphVkI4c3IyMmRkV1hhVTAyUmhzanEtSThoSlI5Y1ZaVjJIclJSRWhDdmFVZFM5RFBtRFE?oc=5",
-   "date": 1460836686000,
-   "source": "ifce"
-  },
-  {
-   "title": "Le Cadre noir de Saumur - Site officiel",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YSmRCcXFVNmVXbEpVZ2ZxZ2xJb2V6aWlKY0UtdWFCMlZ6NFlmQl9pS0ZwMjZxM1I1UXFoT0N2WDhrTWtxTUE?oc=5",
-   "date": 1460836686000,
-   "source": "ifce"
+   "title": "Fédération Française d'Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBacUlLN3d0MFVBdGF3djVHZUpzWWNEQ1pPYzZubXhfdlFpWkR4VUtaUkN5UGg0LUFQNE9oOHdBMEVHZw?oc=5",
+   "date": 1481252240000,
+   "source": "ffe"
   },
   {
    "title": "Les Top annonces",
