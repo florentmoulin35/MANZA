@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-05T07:53:20.465Z",
+ "updated": "2026-12-05T17:15:22.001Z",
  "failed": [],
  "items": [
+  {
+   "title": "Convention IFCE FR",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX28zZ2NfUEpobEx6N3poSTZOOVBQbjk2ei1HV3hHZ19JbkdndWQtclVGSjN3OTAwV0ZoT1haZk5VQlhpc2FqWTNxQ1NkdVlnSDhOUDMyM1FQWHlxdTkwU21fR1ZaNG8zdmp6dDZkNHNwMFRKQTFtLUVVVWVCSkxuT3o5Y2ZVNk4wQ3dnTXdWYmtQa3VFVUZWZVU3TzJqc0RYT2I3NVEtMXNMRXRVMXlKSXJ4TGxDaGlQMm9uSXUxdEJPNlFC?oc=5",
+   "date": 1796487211000,
+   "source": "ifce"
+  },
+  {
+   "title": "La mue de Nina Mallevaey, un tête-à-tête avec Isabell Werth et l’élevage de Jouétard à l’affiche du magazine GRANDPRIX",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdVlvbE1XR3JWVnF3SVRqbG83TE1Ia1cwN0FtNlBlMnhMVmNkTHd5Z0lONnQ2Z1I4VEViMk5hV1FYRU9LZF9ZeFVrdnh2OTlNUzQ0dVBIRnNFdk03dGpoSFd5WVFlbG54clRDVUNrVml2SHFsTVZTY0ZNT09mejh3TGZQdnlNZXJiZXFtZGUteWVXZkJxbGdsbVVaUFQxSDFra3hzQlNUUnVMdHMzVDNjMEVDMjRlWVlmel9IMFpJdWdkUEF5T0VhZ2ZlOTJHTk9BdVd2d3JvaDlaWWxBcDFmRA?oc=5",
+   "date": 1796485047000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Henrik von Eckermann prend une longueur d’avance sur Simon Delestre à La Corogne",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeXFwRXBfbUdjMnZUek9ORjFWc1dYVHYwU3RjLWctR2FFVUI3VklFUE9xSVFqNU9CLTRuM3NleTZ1ZWpvTjVpZTZDMXN5ejlSdE9YcGtMZV8xaUNQODV0UWd0eUgtbTFwd0lnRWZhb3FyZzhUbkotem1GN2NEenhFNlpjVFJVSVFaX0F2eXQ2WTZERzVfOWVxYnZiWnY4Q0VRdW1qQ29GdlBjZFVjU2ZrajBPUQ?oc=5",
+   "date": 1796461894000,
+   "source": "grandprix"
+  },
   {
    "title": "Sabrina Ibáñez élue présidente de la FEI dès le premier tour à Jiangyin",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGRtMmZtTnJ1RDFxZl85eU5YbVFzMXFHVmo1Y0M2MnIyaF9rQUI0SEtESE1iek44WGdYakdQdkxSM1dHNXhlMWFfV2x3OXNZdkRmTFcxc1VteFRicnprZUFJS19WY3FyLTdDdkZQZWIyQjBnRGhzODJXd2pVdE5vbXBiZThxZ1A0WWcyc3pPeTYwZjBmTEZ0WVZjYXp1N05FMGdjSHBqUHA?oc=5",
@@ -10,8 +28,8 @@
   },
   {
    "title": "Le Salon du Cheval d’Albi dévoile le programme de son édition 2027",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVdnWXphcFRidUV2UFV3eVk3V1VLeFZhTGJFdTQ2NmZQUUFVX3BTVDZZMVBhRVNrLUJBc2J1WVlVcFNzT3pabk5VUm45b0pjek4yTlVCSkdpczB0N3ItN2tMRmU4SnhqQWZidVR6MzQwbzlObWRWRGZzSXFtelJuNmRqZlFpMl9ob2NTQS05ZzMyUVBQaHNaNG15TzJEeFdHSnpUdDhKMA?oc=5",
-   "date": 1796385309000,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmNTeWU1MHZiRjR3WUp5SVU3QjV2SHBjaWV5eUdTSGpjTXM5dWJ6U0NtMEpoX2JDZmZqZ29MOU5JR184YU9BVTN6RnpRZXhfaGJqb240ZDY2WFNKM1BhNkNLMFY2WFBDeTZfVU9UejQ0OEtTMmNnN3pBVEZMOU1iTkgwSW85RlQ3UXlxX25FaVJJTjk2TlRweGV1b1Zsd3Jo?oc=5",
+   "date": 1796416129000,
    "source": "grandprix"
   },
   {
@@ -25,6 +43,12 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGxDQnU4cl9nRnp4aUk5bHBXQU1mVE9ZbXJ5NllRZ3lpNVlJeTNyM19LYXQ2ZE82UzZPX2d2cVRjaDJ5bEpmUzgyTzBSYU5PWnM0Q2E0c2w3emNJRG5FLXBkUE9hbVEtMm9mQVJXNjRtS1BuRno1MkJ5eGtVNkpFbGVzZU5LM0JaRF96R2xsY0lRZ1Fa?oc=5",
    "date": 1796322339000,
    "source": "ffe"
+  },
+  {
+   "title": "Richard Vogel conserve la tête du classement mondial, Julien Épaillard se rapproche du Top dix",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSjdialpKenpwOUdjdEE4SjVrMlk0OG1PZTRaV2FOTkpndDk5Vm5XRFVnZ3dncjF6MUxUOTlON09WanRRcnNtSXlEWEc5ZWtRdVVaN3doUVM3WFE0Q0tTSHd5d0tZLVRaaF9xeFRvWkFEV0w1X05HS1lnU3NvYjk1QUstbmNWcWJTUUVwbU1hQ1U4OVk1NHB1YXhmcXNIVVhVZktCQnN5bVZUdWlodFB5LUExdWw2aXgyVnkxUEhDcU5rOXdjWEE?oc=5",
+   "date": 1796318215000,
+   "source": "grandprix"
   },
   {
    "title": "“Je pense qu’il y a désormais une prise de conscience en matière de bien-être équin”, Sabrina Ibáñez",
@@ -45,27 +69,15 @@
    "source": "grandprix"
   },
   {
-   "title": "Abonnements",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52RmxNbjdBbVM4OW9QWXJsSWdpUWdzZU1QMmFnekNMcV80LU1WdkZhY0U1MWt5dGJBSWhiU183OVdhcmRoN1FlaWJPWWJjX2hZLTJ4d3pIMTVTeFU?oc=5",
-   "date": 1796192768000,
+   "title": "Subscriptions",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FVEwta2RQNnFUaEtjY2FQT0pFOFBZQkdVZXZ5UGx3ZFdlU1JCQTRKMmRiQVpzMTJPbWFscmNoaHVjSmFXWDJwekRTcWlGNjN6YzBOdDB5aHQ?oc=5",
+   "date": 1796202960000,
    "source": "grandprix"
   },
   {
    "title": "Nouvelles offres d'abonnement : GRANDPRIX Magazine x CWD et GRANDPRIX.tv x Veredus",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVJPT0pWcGd5b0V5UEhyNzUwVTdwM3BTc2tLdlI4QXZNcUxpNi11MW9pNUlSU1VXRTI5MXRsaU96VFA0aDQ0b0RlUmFIU0Y2S1hLbGFlMWtpNkwwd0pxWmtnUXhOZW4zOWE0dlkxN2lTbFpEdFgwUi1wbHA3WHE3d0h5SVAzUUs0Rm1YWk4tN00xMU0yQWx2amR3emo0MTZXamg5REJUU3VjOXJsN09SRE80TU4?oc=5",
    "date": 1796136473000,
-   "source": "grandprix"
-  },
-  {
-   "title": "Kelstar Derick, un jeune médaillé qui n’a pas fini de faire parler de lui",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdGJYaDJWRy1Gb0xQZGwyX1VxZzhVUENYMkQ2cG1QV2tTVUcwSUhLcGlhSEEwMHI3UlhPQzJiNnhLRTBXc2J3NzNCWlNDNnR2MEJMb2ZoQy1KSkdQcEloNEF3TTVLdG56STRMN3JPdDBoRmxxQUxHb2h3Yy1zWGgxcFBoUVFienkwY0hTSHN5c01WWUJYWGFITzF1WHY4b0lMcHVJVUpTRUI?oc=5",
-   "date": 1796064505000,
-   "source": "grandprix"
-  },
-  {
-   "title": "GRANDPRIX recrute un(e) Chargé(e) de production marketing & opérations publicitaires",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGNGdzY4c2dmdUpCNEJtZzV0dzdoUC15N0RmbFlvUTBWcEphQi1YdktMb28tbWZoejdaalRLVGx6aDlzR3F2dXpKcDg3QmtOZmU5VDlwMVJqbDVBY1JmQW5kaFlnenZONzZ0YmNtTWRfM3lkRWdiSndqam5jcC1VS0JSUDdXOFloM3JaX19ZbzhGQkVDWW9XQmFod1JhNURteHJtZVpPVWVCVXdaeGtjZjNXUQ?oc=5",
-   "date": 1796036447000,
    "source": "grandprix"
   },
   {
@@ -127,12 +139,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTlN4UXRoTGNubXdZbmNJQl9RWUFJUi1NOFFKUjFqYnRfS2RRXzhPZnhMSGptcVFYUnBuU3VCS1VhcjhPSzdNLW11THM3bmtxeE0xOVZkS2Y4NXNjbXFrYlo5NFpYTWlxVjRzcHd0Uk9TT1V3dndOS01TcE9kS2hES0RmRzBlRU1kaHlMS3FFVEp3V3dONlFtNEVXTUloWHlYZGlVOVhHWW1MLTg?oc=5",
    "date": 1794816000000,
    "source": "grandprix"
-  },
-  {
-   "title": "BOOST ACCUEIL FFE",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ294N2t1clNHQ3RRN1VBanVqaFQ3dzdpY2gwcWx4SkwtNElHQ1BWXzY1VUcwdmZDeXNXdUlTVzd0WU9LLVNibTlqaDRXcjUyVS1DZlkyN2tPZFZrUVNzdGFWT0k1anZQdUJ2cjVsWFl3MmRyeHl1VVNld1RoY2x0QWNSSlBIYTZ4cy00?oc=5",
-   "date": 1794748046000,
-   "source": "ffe"
   },
   {
    "title": "Formation BOOST ACCUEIL FFE 2026-2027 - 14 JUIN",
@@ -273,18 +279,6 @@
    "source": "eperon"
   },
   {
-   "title": "NEWS GRANDPRIX EVENTS",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjd3dxUFVQWXVxejFVOVJKU1NaaTNCY25Gbm45aWVqb3BKa1ZUTGs5bDhwUC0tYXgwTEJPekJwVVNON2UwRnNGLU80RWRUb2FYVUdScHM2OWJRWTdCVWZidG9ja0RVaGkwU05BVXNR?oc=5",
-   "date": 1756324169000,
-   "source": "grandprix"
-  },
-  {
-   "title": "Jordan Molga M, le cheval de tête de Nicolas Delmotte, vendu aux États-Unis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSThBeWQ2WUgwOExVOG4yejk4WnV6Mm1wcEFsSUFXRWh5LS1tSGFIcnZDaHo3OFp1OS1vWTJmSnpNM0pIeXRQa3pkYkZjSTd3dGFPQlNKRTdQQTgwaGZCWEVPSXROY1ZJQml3NzRQUzhiejIzYUt5TVYteUp5bUJ1T19GajBXSWduVEVYSFdqNzR5VG5iOWl2R01OY1J0T09YbEd2QWJoZFpDdw?oc=5",
-   "date": 1756278000000,
-   "source": "grandprix"
-  },
-  {
    "title": "L’Eperon n°461 – Mai 2025",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAteFNUdTQzc0xKblg0NVhodVZQVko5dHU3NU5ENEVmNHczRWhrZVQyN2k2Rk1DbWkyZFZQcGNZWG1MVFo5TE1FS3FIVXRTelBwUUw4STRtTmk4ZHdpejd1enVUb0E?oc=5",
    "date": 1752901909000,
@@ -351,6 +345,12 @@
    "source": "eperon"
   },
   {
+   "title": "Un cheval a disparu dans les Yvelines",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUm9vZHN0ZUg3WTJ1SDh0YW9FUVdFTkNsQWpmODFLOE1XbjNLWWpUWVBPTlllNWViS3NYdmFrQzcwa3RrSTJZN0xpX2Q0NnpVQVZtOHJFMFQwWU9UVUY3OHZOWWtkbHZ4ci1DWk4ydUQ3ZkRwZ1ktNWpjeWFEclNqRQ?oc=5",
+   "date": 1677484800000,
+   "source": "grandprix"
+  },
+  {
    "title": "Pourquoi et comment souscrire une licence FFE ? | Fédération Française d'Équitation",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaRWcxamJ5TE16b05iTjVyZzFabjhOdnJSSEd6WEdiVERxeVlLcTlqMFJ2NXNUZVNqM1hMZnJfckNHMFlrY2ZJQlZCZ3hCd0NTVWMtS1NqVEVDSkNRelFlUWoycXRUdw?oc=5",
    "date": 1673362864000,
@@ -360,6 +360,12 @@
    "title": "Qu’est-ce que la CNIL ? | Fédération Française d'Équitation",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5TRHE2ZjVVbC1CM2NreVQyR0x5QjFmSkY4cjJGdld6R0Z1TkoyZ29GTm1SVTlDQkUyeEtlQQ?oc=5",
    "date": 1638462081000,
+   "source": "ffe"
+  },
+  {
+   "title": "Para-Équitation",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdnAxeTRiNEhLSVd1eGxQajZlWXJSa2pKTFROOUIxa1dpLWdtSHAyaG9UR3dwZ0N1cGVtXzI5ZEM1ejd6YXQwRW9pM3F4YzQ0blIw?oc=5",
+   "date": 1638273399000,
    "source": "ffe"
   },
   {
@@ -456,12 +462,6 @@
    "title": "Carte d’immatriculation & Propriété",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVhVV0VqS3JVbHZOcUxCUUZubThLNnFpbkMtUDQ3UmswVGkzcjVYcUFXVktWUFFPbjQzeWxFQWxNYVJhdXY2eEdJRE90dlptalF4LTNLSE1XOGMzZ0pPSV9BaVBtM0ZTczk3WUV1N1dZWFdtR2FrNm55MHVWYUx1TzFyQUtEYVotdUhMT3EwbTVZOGRRWUE?oc=5",
    "date": 1460888442000,
-   "source": "ifce"
-  },
-  {
-   "title": "IFCE - Institut français du cheval et de l'équitation",
-   "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTFBYYzZiSE01VVdVNjVxRVhmd2JraF9kalV2QTc3SDQzZGhkUzFGOG13akZlSUtNenc?oc=5",
-   "date": 1460879627000,
    "source": "ifce"
   },
   {
