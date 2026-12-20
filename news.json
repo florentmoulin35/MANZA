@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:36:19.631Z",
+ "updated": "2026-12-20T20:07:24.867Z",
  "failed": [],
  "items": [
   {
@@ -63,9 +63,9 @@
    "source": "ffe"
   },
   {
-   "title": "CSO : Club Poney ST CAST (22) - concours N° 2734852",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcjRIQnljWmVCelVnN1ZWMzdyTXVxczFxZGtHdlJobUx1SGdhT2xLN0JYQmV6SGFVaFhESlVCNDRVbUFKczJBcnkxNURoN05WSmtNcFlWeXFjWFUzc0d2X2N5cnA5am4zTXVJSHp6M25JRlhtVWN3aGhEVjBjRVpmVTE2MkJrdEZQbnZN?oc=5",
-   "date": 1797311992000,
+   "title": "DRESSAGE : Championnat des Côtes d'Armor Club TREGASTEL (22) - concours N°2734734",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFVFNjNvdmVmTEJwRkZqM3FPSDBaRHZBYzBFTDhQNFVSRU9yaW1fNld6UmlzX1JIUE9SSmRKNVBkWS1kcFhDNl9SWjBIc0k1VWNUbHZ3YXFJQXcyOUplLUJNV0JoUEVabU1JMk80SUlkUDFMSm1ZTlJ4ejIxbnpHTlNKY0tvSkpXY2N2TVluRWIyNlJfWGgwMXMtUnhMRnlnN0ZUUzdzRjVGSlc1Nmc2aU5yRQ?oc=5",
+   "date": 1797315270000,
    "source": "ffe"
   },
   {
@@ -156,12 +156,6 @@
    "title": "Black Friday GRANDPRIX : -30% sur tous les abonnements annuels !",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2R0d1g3cUpNaUFEQ0dCcEd6V0NHRDJCbTZlT2Y2eXc1SmJNVlFkMjRtMWRfcmd2TlZNUG9BcTd1NGU1VVJCOXJMU1laSXA4M0pXZDV0TUtSSFZhNFhQWG9FZ3NJMmxQWUpuRGVTSDE3SW5qRDRJS0lHN0ZkZHA3VVRKMzlNc2RER1JiUDFiSnNPNUVuTmRCb1Vn?oc=5",
    "date": 1796025600000,
-   "source": "grandprix"
-  },
-  {
-   "title": "Arthur Le Vot est dans Riders Club, présenté par Kamel Boudra",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLWlMeHdtbkZzSW1JY3ZfZC11RUYzUGRlQlJPNHR1LTh3ZUxLUVhIX3QxMmJ5RUZfRS1HRmdiWnQ0SzVDZk9fLUZ1OWh0MmdFQXphTTFxTkxCbnB2MEVDTmExcUh2cHUyOHpoSTFMaXFfRzJRN0xIZkZjbXNfaFM2UERiWGV4cll0YTdIRWkzM2MtSzJXQThNeFBn?oc=5",
-   "date": 1795766400000,
    "source": "grandprix"
   },
   {
@@ -291,6 +285,12 @@
    "source": "ffe"
   },
   {
+   "title": "Equitation - Nombre de licenciés",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NZzJEM1poLW9rQVFsOVlqN1hhbGVuWUlvWktfczRJdDA0aXBQMVhWdXdhUllZX1h0bjdTOUpWU09jejdFY0RnWHNFYkNsN1FEemwxQjF2bnJqM2FJU3JocEoxaXh2cG1nTUp0QzNXX2JzaWtLMDdWZV9oZTJmeGs?oc=5",
+   "date": 1711787098000,
+   "source": "ifce"
+  },
+  {
    "title": "Le Pôle de formation IFCE – Cadre noir de Saumur",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDIteExjZlN6VlRnajBaT09mb3RFY0E4ZXFfbWxZY092Ql94Z1BFVGRBd0hSRXk3OXpoYU1FeXUwZ2JvUkJDMThCODF0aTNfYUFUZUk4NllEQmJ6UHkzbW9BMzFVZDhjYjJTMXg0UENENGQxZUJoMDhSZGc1S2pmWXBWLS01RDVrcEpxTHA4bkpqYng5U0FEX3NPMlFTMjJqZGxEUU5ZUEJFSG9ZZnJkRkdB?oc=5",
    "date": 1702917740000,
@@ -405,6 +405,12 @@
    "source": "ifce"
   },
   {
+   "title": "[VIDÉOS] Vos vidéos de parcours du week-end dernier sont disponibles sur GRANDPRIX.TV !",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUThYMjhxWXRzTDVNR3l1QVV5LUtIYzhjOE1CUlRLZmlPaFdGeHh0VWRxLTI3c0V6d1ptTVRfVmN5X1NVOU16Ylk1WnZHbm52bDZ4NGxBaTRHNHBkTDAwUVV2NHZObS1lVlNMMGNid2NHVnpSUHAydzFHaElPcmpWN1JaYzRVYURxbk9nRlZCOWllOFNNS0t3RlZ3UkF1blU0NTFlLVRwTzRYSHkya21fSGxzakRKQmhRWEU3eWJR?oc=5",
+   "date": 1555657200000,
+   "source": "grandprix"
+  },
+  {
    "title": "Accueil - L'Eperon",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1McVpPY3RfSEdCeHd0X0ZKb1NaRlBSTkQ2Q1JiSWhWNGVUQ2MwSEFSdXllSmROakxRMkRZ?oc=5",
    "date": 1537209310000,
@@ -433,12 +439,6 @@
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XNXFILVZoN0U0UnFSV2dSdTE1MEJDeXFueFkxRG80ckNxZ3ZDNXhtVkdIc2czbEE1UVZ1SExTMVpJdDcx?oc=5",
    "date": 1484441891000,
    "source": "ffe"
-  },
-  {
-   "title": "Les Haras nationaux",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LVTdVS0JsNnZqajdBRXJyTkJrU1Z5MWtaNnRPYmlKMmZaNHVmekdTMmhacG1FblYyZS1VbElCV19tODBiMVBGeUZsTVE?oc=5",
-   "date": 1460980515000,
-   "source": "ifce"
   },
   {
    "title": "Vérification d’une attestation de propriété",
