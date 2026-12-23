@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-23T00:30:40.258Z",
- "failed": [],
+ "updated": "2026-12-23T11:31:52.710Z",
+ "failed": [
+  "grandprix"
+ ],
  "items": [
   {
    "title": "La FFE et les ministères poursuivent leur collaboration autour du sport chez les jeunes",
@@ -13,6 +15,12 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY3pEM0trT1k1SlVQdFd5a2JnektIYkRJR0piaGlVQmFHSTlhc1hVTW9QbmcxYUJGV1dhVGJqMmhPY3NhMnpoUlV2MXNQU3JmZFY3b25zRGlmbzBlS3B6YnNJQUxHdEltU2w2TmYzUVlpaHJVU2MtU1UyTTJxOHZkdzZ3QXd6cnZoNno2Mm1sZVNkeXM?oc=5",
    "date": 1797949197000,
    "source": "grandprix"
+  },
+  {
+   "title": "Cérémonie des Peg'As d'Or du Grand Est 2026",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWNTVUl3eUY3Q1dNYWdCWFpzTmRLTC1lRldDamtlbV9rZ1dmM1VBSzc4UlBiYW15c2dEVmZGdnQ0c3hmMGp2ck5RMjA1T0FYMnV1ODBGREdxSkRsVGxlaWlBd096b2Q2amJiSTJEcFFEMnVSZEZyVFNkZEN4UFZRNkk1V041dw?oc=5",
+   "date": 1797945773000,
+   "source": "ffe"
   },
   {
    "title": "La France se met à la page du nouveau Code mondial antidopage",
@@ -43,12 +51,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDE2Z0E1Tnh2YWZ5elhydk5ZQ2tDbGV0VEtPTTVUZW9xZ3JIOG1aQUFqSjRJeU5uM05HNlplQkRacUNoeXltWm9YVG0yaVd4TUJNdlNLNTRqRUQzLVZUTC14TE4xalBSTTQzbzlFejlUbGE3dm5EcVdUSE9mM2hleTVBSWljSzJqbWxlazdPeFFEcXFBNUxPZkZwb0IwNWM?oc=5",
    "date": 1797848398000,
    "source": "grandprix"
-  },
-  {
-   "title": "Épisode 4 : La préparation mentale en application",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWZ1LU14cGxsNlp4QUpvQWdwVnB5SjNoOHRmcXZHQUQyVm1DdHFYN25PY2J0eUZQY2dYQzlkLVdrY3Fub2twajRvNlA2TkpBS0RncWc0Q2lTa1JIQmphRGJDUGpDQm1HMUZCZm9XbUlGWk9LYkt3cnBVUWhiWDZHUEEzVVNmbkpsM0ZycGZhS3FrblJOemtTNEtFV1AzQTBaUXAzR20zYy1PaUI4c01jbDVnSktXUQ?oc=5",
-   "date": 1797847200000,
-   "source": "ffe"
   },
   {
    "title": "Actualités",
@@ -126,12 +128,6 @@
    "title": "CSO : Pro Amateur PLUMERGAT (56) - concours N° 202756019",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVZSaWZDLXg3Qk1mX2JaZGYzV3d5UTBvV1I4bXhTOGM0Mkx4N0sxaTQ5LWlKUG1FVlE0ektrOTR1VUtfTFRKUUt5d0sxVlVRVmhpLWpYeVU3QlM0YWxXbzh3R3FIMXVWR1VGc0x6QmhqZjk3OWJVTUkxMEdiU3RqMWYyREkzMldRaTJzQzhXNjRtdw?oc=5",
    "date": 1796755831000,
-   "source": "ffe"
-  },
-  {
-   "title": "CSO : Club BETTON (35) - concours N° 2737486",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSzJabm1iQ0xNZnQybG9DWEM5MkNON0pkSUpCVTJGYVBsU2M0LS1DeDRxQVY5T1ZYOXVKUXdvbnV2a0x4VlZ0UkNheGNzWkthRF9QR3VnSU81T0Z2OVRsN1RObllhRVZiVHFSUFJ5UkxtbHNULWI2YmlRYUNBWmJPWXhR?oc=5",
-   "date": 1796653670000,
    "source": "ffe"
   },
   {
@@ -225,12 +221,6 @@
    "source": "eperon"
   },
   {
-   "title": "Événements à venir",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jZ0NoaklEZzhPUWhTcjFPZTFKMVloQ1NKQ2I2S2hBTnJyVXpQN1hBNXBCZWhvRVdKb1ppTmJiMEEzMlNsbXlFMDA5QU9oVWs?oc=5",
-   "date": 1780125799000,
-   "source": "ffe"
-  },
-  {
    "title": "Championnat Pro Elite : sur un hard rock, Julien Epaillard et son ‘Queen’",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa01MVzdtbHdWWVpMazVlb0laMkRjQzduMWMwOEVpSVpzUG44UWZaSWU2M0ZCVXg4WHFjcDdhbWh1dVc5cnM0M1h3cDBUdGVDckxnTnZHNGJxdkwxZHBEZDZfTC1nSzNVWnkwLWg4enBHRXkyRngzWWJVS1doVF9VLVBRSVVhTUpISjJLRlZHZjFCbFFlZU9n?oc=5",
    "date": 1777100400000,
@@ -273,15 +263,15 @@
    "source": "ifce"
   },
   {
-   "title": "Nicolas Blondeau, dernier pied à terre",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FT1drNXROZjFkMm4zekl4QWJ4ams3d25mbUgzOXdfWUw4VlhrYVk2S0RzWlNfYjAxUFVTeTdZZnRmb2RsLWxTY1Z0RDVXdjY3NDN1c3VhTWpHZkZYMVpxSHVVc3VsUTUzUHR1OWZn?oc=5",
-   "date": 1769068800000,
-   "source": "eperon"
-  },
-  {
    "title": "Abonnez-vous",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40OVRBLThiT25BbWdIcE1ZNmpFaHVuUnV6ZU1LSC00TjVuUWVXLXZ3RVR0ZlA1WnJENTUwWFI3dGhvRWdyT3VJSE9GWDI?oc=5",
    "date": 1768896000000,
+   "source": "eperon"
+  },
+  {
+   "title": "PONEYS/Analyse : Faut-il être un cheval pour briller à haut niveau en épreuves poney ?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0RLMU5Ib3lIdnBQdWVYQUU4NGptWWRIbTN2dE9Lb082bFlobFNlY1hqYTRrUHF2anV4NHpKOFN6aFI5MHNYc0wzc3hWclB3SHJodV9GS2JROGU4ZUM5NnRyNDF3cFhweHlFa0pmZjM0M01OTERlaXoxVk5NWXdhOEotbkVPOTRnb0lhNHVNZkdrdnl2TFFDWVlGTTE3bzNIeGxOU0p6S1V5QQ?oc=5",
+   "date": 1763712000000,
    "source": "eperon"
   },
   {
@@ -297,9 +287,15 @@
    "source": "eperon"
   },
   {
-   "title": "AG FEI : le nouveau règlement CSO approuvé",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMWUVmaWcwWGduQU5jMk54Vm1tQlNTcXZySXpFWEJCSWRvbWJMbTV5Y2dmc21zT3ozaERlcjZrQzJIOXZDQmdkUlNHLTFBNDZ5a1lyZVJsbnhWZ2hiZlBXOWhBVzc0dVI4aXFGOUw5cGgzdw?oc=5",
-   "date": 1762675200000,
+   "title": "Formations & stages - Stages CRE",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FaGhYZmh4VWVCNGxiYzFmZjR4SzRBamRjdncycXVQTEExcXprZzYyWmtMdWl1MjBRanBUc0dGOFR0MWRkX3h5QXhkbjNPcWF4RTdTTW9Va094LVE5WGZYZGRjUzZLODBoZ0YwYmR3?oc=5",
+   "date": 1763041853000,
+   "source": "ffe"
+  },
+  {
+   "title": "Dermatose nodulaire : et les chevaux dans tout ça ?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUjVXcW9aZkxHNEVwcksxMUZReVBJSkh0TDRnTWlBX2tVLVc1ei1uUGhURXB2Snc4SnNXNGMtMDRjdkNxcmExVkdlWnhQcjEtQ2RvLWowUmJEUGozOW4wLVRZSGlXNnozeXdtQloyMXgyZ3JLSG1OZEVfdw?oc=5",
+   "date": 1762329600000,
    "source": "eperon"
   },
   {
@@ -309,22 +305,28 @@
    "source": "eperon"
   },
   {
-   "title": "magazine Archives",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sVFRmeE1JRGpUdFh2LUpWOTN0Nm9iRjRIMWJvR2x3ZVVkdWI0dVQwbFFjZFFCckZzbktJYThhcTB2ZTlhaFZFOFlZaFlRYWl4NXR4eko3NA?oc=5",
-   "date": 1752218118000,
-   "source": "eperon"
-  },
-  {
    "title": "Système FFE Compet Coupure Nocturne",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVHZNQWFiNE83YmtqREt2SXM0UlpLcnE5alY3LS13SVV6WG96dksxOGo3N0NseGsyVkhiQUF1dzhkbUdJTU1vVy00LWY?oc=5",
    "date": 1740564084000,
    "source": "ffe"
   },
   {
+   "title": "DYNAMIX DE BELHEME",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjNYM0x2RW55YW0wYlg3bmRXblhubzMyYmN6NjhGTUUzSWRabWU0QVhYSHlJY18xNnUwSnhobl9WU2g5dGUwbGd6UnQ2UmRBRDJCbEJsb0RqS1ItS2F0Ty1UOFdyYklFZ3FsMndaNGwtU2JYU1FTVFZwZDhEM3U2bGZ3bFNLY0pxMXFqLXJGU0lXUQ?oc=5",
+   "date": 1736425246000,
+   "source": "ifce"
+  },
+  {
    "title": "Le Pôle de formation IFCE – Cadre noir de Saumur",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDIteExjZlN6VlRnajBaT09mb3RFY0E4ZXFfbWxZY092Ql94Z1BFVGRBd0hSRXk3OXpoYU1FeXUwZ2JvUkJDMThCODF0aTNfYUFUZUk4NllEQmJ6UHkzbW9BMzFVZDhjYjJTMXg0UENENGQxZUJoMDhSZGc1S2pmWXBWLS01RDVrcEpxTHA4bkpqYng5U0FEX3NPMlFTMjJqZGxEUU5ZUEJFSG9ZZnJkRkdB?oc=5",
    "date": 1702917740000,
    "source": "ifce"
+  },
+  {
+   "title": "Abonnement 1 an",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuTXcyaFFiNHQ4THVUVFBZX2NkTkMwZ3pETHFNa01Kc29CY3FPTWZubHhvV1RIbXpvWmFmeC0zanNJMnN4eXVvalpsUkRHdU1ydFlLQXVaeHB6S2xF?oc=5",
+   "date": 1693385148000,
+   "source": "eperon"
   },
   {
    "title": "Conditions générales de vente",
@@ -361,6 +363,12 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXlHSVhOTDZwRVMzODJMU0pBRXFlR2xwS1pzYzdPNlBPUHlTVklEcTNNVHpUTU13bDlrY1FWMkUyenU4RWt5elFRd2JmU0kzU05LbVhFbHBCYXZ2STd1Z21hY1Z4cnRVWW4tNHVyQlhubGhyV0xTcEJTLXZBR2IwQVUzalZzcGVzS2dPaHNFWUU2QQ?oc=5",
    "date": 1654497742000,
    "source": "ifce"
+  },
+  {
+   "title": "Centre d'Ogotaï - Édito",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE05NER1NW85U2FWYXRCMUdFNWd4LUVZQ29LM0hOeF9jWDE2UDBJZkFEZmdVQkNMaWR5UXpBNnpuY05KY2M?oc=5",
+   "date": 1651942587000,
+   "source": "ffe"
   },
   {
    "title": "Qu'est-ce que le CCE ou Concours Complet d'Équitation ? | Fédération Française d'Équitation",
@@ -411,9 +419,9 @@
    "source": "ifce"
   },
   {
-   "title": "Préparer les Galops de cavalier",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WeS1pUVRuNXhWVFQwOE43NnB1WERPX1lOV0FSNXl3R09LS24zUU1nRUtGYWZMM0RjVmpLWmx5LU5YcUljTElhbXlnMzdPLURUblV1Yl9ZVTlsWjVkajZtWEU2dw?oc=5",
-   "date": 1574235384000,
+   "title": "- FFE",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPcnh2SEtZYXllVDhUTWk1ZFh5Sk04NTZ5QkYxanloTC0tenBwUDJqRTBiWEhQaml2RWdINnltNHh1UEdBajZxeUdfblN2TWRuOU5OS1I1NnY2b1dE?oc=5",
+   "date": 1559509813000,
    "source": "ffe"
   },
   {
@@ -439,12 +447,6 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM2dvcmkxRjU5eGFCbjZkTEJuYUgwc1BxeWk5MkNXbnVvVGo2YktFYjFVWTJ2Q0gtek04OFFMLWJNTTRXc3k3MVZXUlB6RmdXeGZlQUdld3A4R1dKS0JEM2NxZGxJcWZfTllNSXhFV1BndDQ0bzk2cERVTGhLVlY4SlpiU2FpdXRrd0t1MjcwanNKNVAxM3ZwWjNwTElmRUMzRTJWb043NVpYeFVCY3pIU0xSMnNwQnBaQUdZQ29tWUVmN3Z0ajc0ODdFU05tY2FxUEdrWFhLeEdtZFFHanNEbkVkRm5xTC12SmdDSGdVNnpjX2F4OWRSZWw5LWMyUQ?oc=5",
    "date": 1486897737000,
    "source": "ffe"
-  },
-  {
-   "title": "Les Haras nationaux",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LVTdVS0JsNnZqajdBRXJyTkJrU1Z5MWtaNnRPYmlKMmZaNHVmekdTMmhacG1FblYyZS1VbElCV19tODBiMVBGeUZsTVE?oc=5",
-   "date": 1460980515000,
-   "source": "ifce"
   },
   {
    "title": "Vérification d’une attestation de propriété",
