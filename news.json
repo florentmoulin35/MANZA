@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:05:19.958Z",
+ "updated": "2026-12-26T05:58:58.495Z",
  "failed": [],
  "items": [
   {
@@ -51,12 +51,6 @@
    "source": "ffe"
   },
   {
-   "title": "Actualités",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MdFZ2UDN2UmhlcTNFaFdrQW9tdE9iSUxxQThuN3VMUm54UWk1UHZ6YlVURG05cDZKQVU3V0k0dnVZLUVjcDJMSzVyYlk5TlVa?oc=5",
-   "date": 1797844650000,
-   "source": "ffe"
-  },
-  {
    "title": "Championnats du monde d'endurance 2026 : la France au pied du podium à Bouthieb",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0NlVEdHYS05YTdZSEN1X0FoM21SMmE2Zm40MEwteEJBcl85MGktZVJQSHdzV01Yd0hjOWxtMTgwUTNkd0FoYlV2Z3c0NFhKX0dQdjRhTTZ3dVpSN3R4OWEtOHJ3OGxmT0duVFAzcW9rbG9KX3h0dkxqRlROTWc3SVhYSV9YYUFzY0Y3Rm9WZzRCMkhXZkFIZnZFWEhLVHFLSktWSVNyMTdLWEly?oc=5",
    "date": 1797708882000,
@@ -67,6 +61,12 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDVOU3MzRlcya0dWNG9CV1UxZlA3M0dsdFBqVEdqRGE5X3BzdnEwdkExWTBXcU1hdjlpTWdzSVE0ZmF6b1RjTTRkckF5WHN0OGQ2NVdIWk1aMDBQRFVSZFkzY2pXczNwMGRENGYtZmFQdnpxWGlFWWlyc19XWi1ZTWFzRzVad1UyYmx2MkdyMTdjanlsX1dodVd6ZmpLYXUzTFB3VDdaMDQxTlZ4NnE0Vnc4Rzg0MWs?oc=5",
    "date": 1797494400000,
    "source": "ffe"
+  },
+  {
+   "title": "\"Chère Tinka’s Serenade”, avec Billy Twomey",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTk8xblN0VnpVMVZYVS1HRW9YaFMybmVhd3VxQm5rTk9iczlrZk5PZVFoczNrYlllYkFndjlNQnRVTm9kaU5vdGdXeGVnTkdoaHZUdVBua1o0dzBqT093c0cxbzdtOGNKWDl5V2oxMG9hNk9MNWJWYktHY3F6dw?oc=5",
+   "date": 1797408000000,
+   "source": "grandprix"
   },
   {
    "title": "EQUIFUN : CHAMPIONNAT DE BRETAGNE Club Poney ELLIANT (29) - concours N° 2734693",
@@ -135,12 +135,6 @@
    "source": "grandprix"
   },
   {
-   "title": "Le Salon du Cheval d’Albi dévoile le programme de son édition 2027",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVdnWXphcFRidUV2UFV3eVk3V1VLeFZhTGJFdTQ2NmZQUUFVX3BTVDZZMVBhRVNrLUJBc2J1WVlVcFNzT3pabk5VUm45b0pjek4yTlVCSkdpczB0N3ItN2tMRmU4SnhqQWZidVR6MzQwbzlObWRWRGZzSXFtelJuNmRqZlFpMl9ob2NTQS05ZzMyUVBQaHNaNG15TzJEeFdHSnpUdDhKMA?oc=5",
-   "date": 1796385325000,
-   "source": "grandprix"
-  },
-  {
    "title": "Suivez la Coupe du monde de La Corogne sur ClipMyHorse.tv et le CSI 3* du Salon du cheval de Paris sur GRANDPRIX.tv",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGdPMXUxMEdpeVZWZlFURTFaeDZ3TXQyRUlOYTNWZ2VLTDg3d1lXRVhoUTRDMHdGdU5vTnBSMnVGM1BPVzJaMW0yN0h1dEhRbFdVVEN6ZU5FeHJ3dm9FMWRJMmFRWkpmUDRkX2lLSXQwY2puQnMzSktwMVY1dm5BWGxxMjAzVDdBaXR4N21BQktIZVFLMzItZTZGS3dYX3FvM3NFMmJBT3hycTI2V29qOHpFaHg1cElHbVR3S2ZldmdiRE80U3BXUFUwSTlhdmE0UTc2cHlYUVhMVS1pajBtdmV3?oc=5",
    "date": 1796371200000,
@@ -149,6 +143,12 @@
   {
    "title": "Suivez le HorseGP sur GRANDPRIX.tv, avec les commentaires de Kamel Boudra et Édouard Chauvet",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdm5XNEpFOS1GR1BTRS11STdrUDQzbzFRMFZPZ1k4U0tTcUotQ0xtTGRYQ2xBNTU2UVI2X2haaVdJS3pzN0NFWDRRcGxFeWYteGlSRlFQVTBWV0g4WVZXdDctQ2JnT2loNDI3ZzJxdmluUFQ3T1laa2dMMUY0UEtWeFB3TVNJSFhlT3c1cGZPX3RCaHR5X0VHb1NQOWNuQXNLY3c1YlBteHIzdUJ5QW81U25reUNDU0s1Z3o5eWR4TFlaNms?oc=5",
+   "date": 1796198400000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Un dynamisme de compétitions, d’échanges et de bien-être pour le tout proche Salon du cheval de Paris",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQblNTNlBmclJlVDNCM1NrT0JDdHd5aEFHeVFjdC0ybDFoc2RCTFczTVhxQ0RSTXNrWndMSWdVOC16cGVsRFBaTk5IZng3Yk1LSDhWYzNtcjJLUFJUNEVZUS1JbTBDYTJrNlJqaTNPSjZ2ckQxZ3hkenZIXzBYa3ptY05Da1RmWmlreVZuR0ZHUl9mQVFReFV6VnloWVFrVElUdmpWTWZQTUpUX2Y3ME5nemc2OFlMaHZDZF9NNTAyVTJvOHE0VVljc0FoWjc?oc=5",
    "date": 1796198400000,
    "source": "grandprix"
   },
@@ -171,10 +171,10 @@
    "source": "grandprix"
   },
   {
-   "title": "La Filière cheval demande l’accès aux aides agricoles pour les exploitations équines",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0FFeUFxRkh1Y3VacjJzME9qLTZUcnd3SUE0RFo3WGt5djg0MlpFZ2daaERXaEdseG5oYVl0YmxLSl9ScTA3Yl9Fa0g0TUJEWlczdHFub2FTZzZ5NThWQmJkX05GaDJRZUJFbVRMR1pOVzVUTG96aWhVX3gzU2dVZzhqZXJKeFJYUzQ3ZWotMEhmeGFLMk5nSUJwU0R5cS1QUDFqUFNQTXYzNlJIbkxUN081Rkw1SEU5?oc=5",
-   "date": 1793606400000,
-   "source": "grandprix"
+   "title": "Officiels de compétition - mise à jour des grades au printemps 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXduNjRVWW1yQ2hEOVVoeFlVaFhqbFE2Nzd2cDdxenl5OEtSUkdBbkpRcTZvSVRIWHdja2thMzAzOS1XT2w2MC1FcWhuUXdhcUlSbk5EUTk4ZzZ2a3VjSjRrX3p5c3QyX0ZJU0hGa0xqYmNnekhhQ1NicHFqaXdmVEdpSHpZdFZEQmZFOE9ta2syaVpYbWI0dXZuel9TWFZLNzU0?oc=5",
+   "date": 1794556800000,
+   "source": "ffe"
   },
   {
    "title": "François Monmarson, homme de cheval et de plume",
@@ -411,6 +411,12 @@
    "source": "ifce"
   },
   {
+   "title": "VERY STAR KERVEYER",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUJ2OHp3V3h6b0VpZWxMaFBoRWNiNmJDUUh0cTZyUTZjYkJ3LWQ5U29RQV9zTDduV2s0ZjBHcHRYYl9qaVdyYjN0dTVSZEM5d3pLSXk0SmNhWWVNT184bmQ2ZzFOTjZCV1VhZndyMHNLaXZyT3lfbmZpalVxT3pweEpNVWthdzEtYllHcVdBZFBoQQ?oc=5",
+   "date": 1575713051000,
+   "source": "ifce"
+  },
+  {
    "title": "EUROCOMMERCE BERLIN (DEU) Alias BERLIN OU CASPAR",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeW5TZ01DMjBOdld0dWFrdWZaY2ZXall1RGtfQ1owVTZSUUduRjY2LUhGd2ljUFFfNEhlSVNHVXVmYU9RTE5oSlRWYnM5Zlgwb3NKZEhDazlsallnNWRwMExtSXhYLUcwU3VPaDUyY0syVVhLNDBCVzBmelR1alU4T3lRVXMzYmpCUnpLWnRJTFhMOTQ?oc=5",
    "date": 1575372072000,
@@ -450,12 +456,6 @@
    "title": "Carte d’immatriculation & Propriété",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVhVV0VqS3JVbHZOcUxCUUZubThLNnFpbkMtUDQ3UmswVGkzcjVYcUFXVktWUFFPbjQzeWxFQWxNYVJhdXY2eEdJRE90dlptalF4LTNLSE1XOGMzZ0pPSV9BaVBtM0ZTczk3WUV1N1dZWFdtR2FrNm55MHVWYUx1TzFyQUtEYVotdUhMT3EwbTVZOGRRWUE?oc=5",
    "date": 1460888442000,
-   "source": "ifce"
-  },
-  {
-   "title": "Registre d'élevage chez les équidés",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcjNFLUU3MDVJT0V4MVc4OFlQUlppT2tZTGdhaThHLWVQRmxkQkdBSEFZd3NjUDZmQjQtQW40Vl9Wd0RlcE5mSjNTWnZHV0xqMXEwRTlteU52VjFEWldlV2VOQjZJVlYtbWlPemVZSlZYTnlpeWt2TzFnUFRjMGR5QlhrRDE?oc=5",
-   "date": 1460876366000,
    "source": "ifce"
   },
   {
