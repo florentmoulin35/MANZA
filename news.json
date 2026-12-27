@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-27T05:51:31.998Z",
+ "updated": "2026-12-27T15:23:15.824Z",
  "failed": [],
  "items": [
-  {
-   "title": "Un ancien complice de Julien Épaillard rejoint Alexandre Gauvin",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdHZUYkFCRjRZRDNlUFM2dXRwNmFwNHA0UDdmQU8zb0JUVmg5M3ZpRHExc0xFV1VyeHQwSGwzOEVuUWtDZy14M29GUk9NVHlvaVU4LWQzWEhxWUNBZVRGNFM2WHRvRi1nY21wVTJjOVQwdDFydWpSQ1VVREJZLVVnaHdDa3NocXJVRUYxZ1l0bFc5bDVBT1MyR0M5dkxKZkFpbzc3UQ?oc=5",
-   "date": 1798283440000,
-   "source": "grandprix"
-  },
   {
    "title": "Avec trois chevaux aux Mondiaux, les Moerings sont les éleveurs de l’année 2026",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVpxVHZ5MHhqOW0wOTlWWEtWSWk0dmdMN2xYQm1pT1ZGdEVKMGg1T3hndmp4ZVhMQVU1a015LTIxWW8wbG9LeDQzMjFjbHhqUkJRSFE0MGF4ZE40UXh6VDNUenRFalZxNFRXNmpEbGdUZVRfT2lSLTIxU1VYUmdJU3I3QmVTMlhvcEU4akJhU0Q3NVNVOFVhS2Z6bkJuaXlFRjVCM1ZRWFNxNGxHcFl0Ng?oc=5",
@@ -30,12 +24,6 @@
    "title": "Comment “bien” longer son cheval ?",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QZEdwdUV5RXZoenlYcUlpQ3lpclZEc09pMHNyZWcyMzg4OXlXWm10ZHAxaGpPeDdtZC1FcTZsMmhMZmJ2d3ByWGlsMUxBb2VucjZBV3NhVEVUU0QzUkR0QmtqbWVsYW9NUVJmbGtfRHJHVnc?oc=5",
    "date": 1798006089000,
-   "source": "grandprix"
-  },
-  {
-   "title": "Jean Mesnil, patriarche de l’élevage du Marais, s’est éteint",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1N2RlV4VXRYWGh3ZWNrTzl4eFVsY1dXeHF3NklfNFQ0WkZHWjllWDJSYWtfT1o4SHdHVkR4MzlJdUhhTkYzRXlhYVJ5aHE3U1Y3Q0tBOHNDbmMxZFoxVWdPQ0hLcU5WeWV4dDhBd0ZWcVhNcVFsdDk5WmRIMURsdS1CMGl6U2tjQkdjSEg2SF9Tdmxn?oc=5",
-   "date": 1797962435000,
    "source": "grandprix"
   },
   {
@@ -129,9 +117,21 @@
    "source": "ffe"
   },
   {
+   "title": "Steve Guerdat élu meilleur athlète FEI de l’année",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTi03ZVNaUDFsbXFoaDhNeWM4djBZMGdpUGtkbXBFSS1lUnllWFo2dVluNURkSHRweHVuUWpiZlZLbmstTndYcDJBeHBtMW5ZT2pZOVB1THl3REgyV2JROG5zYS03UzJHSGk1LWZvN0VtdjgzRDNMME1kN2V3UkZsbDFmMXRTQlhDblE?oc=5",
+   "date": 1796503316000,
+   "source": "grandprix"
+  },
+  {
    "title": "La mue de Nina Mallevaey, un tête-à-tête avec Isabell Werth et l’élevage de Jouétard à l’affiche du magazine GRANDPRIX",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdVlvbE1XR3JWVnF3SVRqbG83TE1Ia1cwN0FtNlBlMnhMVmNkTHd5Z0lONnQ2Z1I4VEViMk5hV1FYRU9LZF9ZeFVrdnh2OTlNUzQ0dVBIRnNFdk03dGpoSFd5WVFlbG54clRDVUNrVml2SHFsTVZTY0ZNT09mejh3TGZQdnlNZXJiZXFtZGUteWVXZkJxbGdsbVVaUFQxSDFra3hzQlNUUnVMdHMzVDNjMEVDMjRlWVlmel9IMFpJdWdkUEF5T0VhZ2ZlOTJHTk9BdVd2d3JvaDlaWWxBcDFmRA?oc=5",
    "date": 1796457600000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Le Salon du Cheval d’Albi dévoile le programme de son édition 2027",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVdnWXphcFRidUV2UFV3eVk3V1VLeFZhTGJFdTQ2NmZQUUFVX3BTVDZZMVBhRVNrLUJBc2J1WVlVcFNzT3pabk5VUm45b0pjek4yTlVCSkdpczB0N3ItN2tMRmU4SnhqQWZidVR6MzQwbzlObWRWRGZzSXFtelJuNmRqZlFpMl9ob2NTQS05ZzMyUVBQaHNaNG15TzJEeFdHSnpUdDhKMA?oc=5",
+   "date": 1796385325000,
    "source": "grandprix"
   },
   {
@@ -141,8 +141,20 @@
    "source": "grandprix"
   },
   {
+   "title": "Antoine Ermann : “Une première édition vraiment réussie”",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVBaSjlSLTA3VVd0aFg1eEQzZmVvSUlDNEo1UjY1UkYxdEpUOFJTVlZrbGNvNUZIUmZyeFltSXkxWVlNNF85bmxpMFhwZUp1X3A0M3Eyb2ljZXU4bHQzYS1nVFl5RTNYekFYQWxWb0NIc2w2TzVPUFh3S0p4bi1iVGVTQ3ZGYjlhdTNzN0ExTkpHOTFNRHFv?oc=5",
+   "date": 1796284800000,
+   "source": "grandprix"
+  },
+  {
    "title": "Suivez le HorseGP sur GRANDPRIX.tv, avec les commentaires de Kamel Boudra et Édouard Chauvet",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdm5XNEpFOS1GR1BTRS11STdrUDQzbzFRMFZPZ1k4U0tTcUotQ0xtTGRYQ2xBNTU2UVI2X2haaVdJS3pzN0NFWDRRcGxFeWYteGlSRlFQVTBWV0g4WVZXdDctQ2JnT2loNDI3ZzJxdmluUFQ3T1laa2dMMUY0UEtWeFB3TVNJSFhlT3c1cGZPX3RCaHR5X0VHb1NQOWNuQXNLY3c1YlBteHIzdUJ5QW81U25reUNDU0s1Z3o5eWR4TFlaNms?oc=5",
+   "date": 1796198400000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Un dynamisme de compétitions, d’échanges et de bien-être pour le tout proche Salon du cheval de Paris",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQblNTNlBmclJlVDNCM1NrT0JDdHd5aEFHeVFjdC0ybDFoc2RCTFczTVhxQ0RSTXNrWndMSWdVOC16cGVsRFBaTk5IZng3Yk1LSDhWYzNtcjJLUFJUNEVZUS1JbTBDYTJrNlJqaTNPSjZ2ckQxZ3hkenZIXzBYa3ptY05Da1RmWmlreVZuR0ZHUl9mQVFReFV6VnloWVFrVElUdmpWTWZQTUpUX2Y3ME5nemc2OFlMaHZDZF9NNTAyVTJvOHE0VVljc0FoWjc?oc=5",
    "date": 1796198400000,
    "source": "grandprix"
   },
@@ -165,22 +177,10 @@
    "source": "grandprix"
   },
   {
-   "title": "Suivez le CHI-W de Madrid sur ClipMyHorse.tv, avec les commentaires de Kamel Boudra et Odile Van Doorn",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEVwMU84TE41b0c4Y0wyRFRhRlkzYlpiWFhfazNIYjRJVXIzRUo2YmFmd252SW9jNl9tMnI1SjVOZjFrMzVvR29ydlYteDdmZnBzeVF1a1hBQzhnYmxNVHJCVkFYTkttcDhZMVZ1aEZiQU05Q1hpY0MxZmpKeHRsOEdKUTJtenlIeVF1MW9iMXJKQ0pqVmRkVV9lNzNPc2xpd2FnT0l0X2J6cGQ0SHN6SXg0VGE5S1RRaENDYlRvSjhndWJlNGdMVGNhNVZUN28?oc=5",
-   "date": 1795766400000,
-   "source": "grandprix"
-  },
-  {
    "title": "Officiels de compétition - mise à jour des grades au printemps 2027",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXduNjRVWW1yQ2hEOVVoeFlVaFhqbFE2Nzd2cDdxenl5OEtSUkdBbkpRcTZvSVRIWHdja2thMzAzOS1XT2w2MC1FcWhuUXdhcUlSbk5EUTk4ZzZ2a3VjSjRrX3p5c3QyX0ZJU0hGa0xqYmNnekhhQ1NicHFqaXdmVEdpSHpZdFZEQmZFOE9ta2syaVpYbWI0dXZuel9TWFZLNzU0?oc=5",
    "date": 1794556800000,
    "source": "ffe"
-  },
-  {
-   "title": "Le Jura suisse durement touché par la myopathie atypique",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUl6MFhjcTVYOEFaempjNkNxdFlNN1BmaWhLWjNFbmxtMmtYSEUwS3I2ZWNSTEdxT3JjcG8ycDFoa012ZS1HS0xtWWFMX05TMThkRkxmUjlwQ183ekFGOEVvZTg4RVQ0aDZDblE2Tm9vdEdNRngtb3FNc1ltLVcwXzVqenhBeU5uR2d4WVIyQlpsZnZ2?oc=5",
-   "date": 1793692800000,
-   "source": "grandprix"
   },
   {
    "title": "François Monmarson, homme de cheval et de plume",
@@ -312,6 +312,12 @@
    "title": "Le Pôle de formation IFCE – Cadre noir de Saumur",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDIteExjZlN6VlRnajBaT09mb3RFY0E4ZXFfbWxZY092Ql94Z1BFVGRBd0hSRXk3OXpoYU1FeXUwZ2JvUkJDMThCODF0aTNfYUFUZUk4NllEQmJ6UHkzbW9BMzFVZDhjYjJTMXg0UENENGQxZUJoMDhSZGc1S2pmWXBWLS01RDVrcEpxTHA4bkpqYng5U0FEX3NPMlFTMjJqZGxEUU5ZUEJFSG9ZZnJkRkdB?oc=5",
    "date": 1702917740000,
+   "source": "ifce"
+  },
+  {
+   "title": "GALIUS 1'09\"7 (ASC6H)",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ2QySWJrVE5Qd185OTZZNEM3dklDc0NUZ1lERC05THVtLXdqRlNkNDlYeU1ld3luNFdZYTNpeWRlSWJBcC1rd0JoM0RwVmtqNlJZcFlyM3pBR1c3aThXVWNBSDBwdU9mTXBGQ2k5ZWhsck1MYmVPaklidnFGSWtiQmhn?oc=5",
+   "date": 1701929281000,
    "source": "ifce"
   },
   {
@@ -450,12 +456,6 @@
    "title": "Carte d’immatriculation & Propriété",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVhVV0VqS3JVbHZOcUxCUUZubThLNnFpbkMtUDQ3UmswVGkzcjVYcUFXVktWUFFPbjQzeWxFQWxNYVJhdXY2eEdJRE90dlptalF4LTNLSE1XOGMzZ0pPSV9BaVBtM0ZTczk3WUV1N1dZWFdtR2FrNm55MHVWYUx1TzFyQUtEYVotdUhMT3EwbTVZOGRRWUE?oc=5",
    "date": 1460888442000,
-   "source": "ifce"
-  },
-  {
-   "title": "Registre d'élevage chez les équidés",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcjNFLUU3MDVJT0V4MVc4OFlQUlppT2tZTGdhaThHLWVQRmxkQkdBSEFZd3NjUDZmQjQtQW40Vl9Wd0RlcE5mSjNTWnZHV0xqMXEwRTlteU52VjFEWldlV2VOQjZJVlYtbWlPemVZSlZYTnlpeWt2TzFnUFRjMGR5QlhrRDE?oc=5",
-   "date": 1460876366000,
    "source": "ifce"
   },
   {
