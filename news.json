@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-31T06:30:55.602Z",
- "failed": [
-  "grandprix"
- ],
+ "updated": "2026-12-31T16:27:54.359Z",
+ "failed": [],
  "items": [
   {
    "title": "Un doublé suisse souffle la victoire à Julien Épaillard à Malines",
@@ -26,6 +24,12 @@
    "title": "Suivez le CHI-W de Malines en intégralité sur ClipMyHorse.tv",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0tSeVdZVXNzWGxCR1RPa25LMkhuNkdjY3ZFQngyN1NvMV9zRlByaEZlczdNanhIY2RXRHFZZTh1Q1g2Wk1IRlg5QzB3bGFobmcwSWl6Y3hHNFNoWTVWcnB5eHhtMjNfLVBtVndfbUNRVzVQMXNzazFPSTJ4ZHJJSXpfUDJhaWYzYWtBa0J5eVdELUIzSVVReg?oc=5",
    "date": 1798272000000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Avec trois chevaux aux Mondiaux, les Moerings sont les éleveurs de l’année 2026",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVpxVHZ5MHhqOW0wOTlWWEtWSWk0dmdMN2xYQm1pT1ZGdEVKMGg1T3hndmp4ZVhMQVU1a015LTIxWW8wbG9LeDQzMjFjbHhqUkJRSFE0MGF4ZE40UXh6VDNUenRFalZxNFRXNmpEbGdUZVRfT2lSLTIxU1VYUmdJU3I3QmVTMlhvcEU4akJhU0Q3NVNVOFVhS2Z6bkJuaXlFRjVCM1ZRWFNxNGxHcFl0Ng?oc=5",
+   "date": 1798023552000,
    "source": "grandprix"
   },
   {
@@ -155,12 +159,6 @@
    "source": "eperon"
   },
   {
-   "title": "GRANDPRIX lance son sondage lectorat: donnez votre avis et tentez de gagner un an d'abonnement",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xyZXEwazdoX3VuOEg5UWlQRlp3NUNMMmtEc2RURm5USUxGTVZNWXhpdDVudTNVWXh3b0o0MU1VOEdTcEIzUVNmNjRZY0h3bUpMRU1YZW1MaU04ZHlNbjluRjhnRnBYbTREUXNiZDE3Q2ZPU0gwREQ2X3ZkRU0zQy11aGE5YUQ1ZkF3blNYSjNzYXpGTWtEYWNLaG9QQVhHWUFQUDFkMGc0TTZnZ3NGaTd0eWxObWxiTUlhVkJDbkVQSF93?oc=5",
-   "date": 1791788400000,
-   "source": "grandprix"
-  },
-  {
    "title": "Championnat de France des Foals SF : la Finistérienne Quiesa Rose D Chaumes intraitable !",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1VJZHNHNV9PNmZZTUlXZmowRy1jWEQ3TGJPdnFsLVQ5RXdXZkVjcDgxUVpGeFVmMW96Qjl6TGt1ZXhWdy1KM1AxSXA4ZVRYV0JRVjh4R2FpOXVTTHA4TEUwdC0xNjdhM21rRVh2MXc0UGxCWGRzOVA3OTFCNHVrcGx5aFlNZThqZ1NDWnY1MHRjWEtlRVhpbHdKZXhHLWE2YWVoWGtjdW01QTNoUVE?oc=5",
    "date": 1790492400000,
@@ -263,12 +261,6 @@
    "source": "ffe"
   },
   {
-   "title": "AG FEI : le nouveau règlement CSO approuvé",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMWUVmaWcwWGduQU5jMk54Vm1tQlNTcXZySXpFWEJCSWRvbWJMbTV5Y2dmc21zT3ozaERlcjZrQzJIOXZDQmdkUlNHLTFBNDZ5a1lyZVJsbnhWZ2hiZlBXOWhBVzc0dVI4aXFGOUw5cGgzdw?oc=5",
-   "date": 1762675200000,
-   "source": "eperon"
-  },
-  {
    "title": "Dermatose nodulaire : et les chevaux dans tout ça ?",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUjVXcW9aZkxHNEVwcksxMUZReVBJSkh0TDRnTWlBX2tVLVc1ei1uUGhURXB2Snc4SnNXNGMtMDRjdkNxcmExVkdlWnhQcjEtQ2RvLWowUmJEUGozOW4wLVRZSGlXNnozeXdtQloyMXgyZ3JLSG1OZEVfdw?oc=5",
    "date": 1762329600000,
@@ -299,6 +291,12 @@
    "source": "ifce"
   },
   {
+   "title": "L’Eperon revient !",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOOGpQVVlCNUJiSVAyVUpjaDNYRDg0Uy1vaDZ2YlhPZmpWQ0d4Z1I0aEZmMklJYmJWUXVzU1FtNE1fRkhzTUdMdmw4TG40cE53?oc=5",
+   "date": 1734508800000,
+   "source": "eperon"
+  },
+  {
    "title": "Le Pôle de formation IFCE – Cadre noir de Saumur",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDIteExjZlN6VlRnajBaT09mb3RFY0E4ZXFfbWxZY092Ql94Z1BFVGRBd0hSRXk3OXpoYU1FeXUwZ2JvUkJDMThCODF0aTNfYUFUZUk4NllEQmJ6UHkzbW9BMzFVZDhjYjJTMXg0UENENGQxZUJoMDhSZGc1S2pmWXBWLS01RDVrcEpxTHA4bkpqYng5U0FEX3NPMlFTMjJqZGxEUU5ZUEJFSG9ZZnJkRkdB?oc=5",
    "date": 1702917740000,
@@ -308,6 +306,12 @@
    "title": "GALIUS 1'09\"7 (ASC6H)",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ2QySWJrVE5Qd185OTZZNEM3dklDc0NUZ1lERC05THVtLXdqRlNkNDlYeU1ld3luNFdZYTNpeWRlSWJBcC1rd0JoM0RwVmtqNlJZcFlyM3pBR1c3aThXVWNBSDBwdU9mTXBGQ2k5ZWhsck1MYmVPaklidnFGSWtiQmhn?oc=5",
    "date": 1701929281000,
+   "source": "ifce"
+  },
+  {
+   "title": "NORVEN DE MERILVER",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZExESHJ3ejcxRXZ1RTFtOHVvek5wM0NDZ2ZTaV81Nm4wNk5hREtaenU3U0hDMzJRbjBkVEc1dF9icGNVcHRCb3FsTEVVUFRncWZwRzF1Wmh1YmFHZkdXbUxpdXd1cGlCdmdITndXd01RaXBQZV9YZ0s4T1R2ajRIMGFaOVpFUnhiZ19uRVhEZkQ4QQ?oc=5",
+   "date": 1696609774000,
    "source": "ifce"
   },
   {
@@ -341,6 +345,12 @@
    "source": "ifce"
   },
   {
+   "title": "Centre d'Ogotaï - Édito",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE05NER1NW85U2FWYXRCMUdFNWd4LUVZQ29LM0hOeF9jWDE2UDBJZkFEZmdVQkNMaWR5UXpBNnpuY05KY2M?oc=5",
+   "date": 1651942587000,
+   "source": "ffe"
+  },
+  {
    "title": "Qu'est-ce que le CCE ou Concours Complet d'Équitation ? | Fédération Française d'Équitation",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JQndXbVpsdXQ0Tk1McnRMbnhqaE05THduaDdOQWZPdkx3UzRwRlNVYUR2c0ZHX1dUTV9wZjNuVzVET2lMd3lQVmZ5bGY4Ql9GU1VNN19tbU0?oc=5",
    "date": 1638267804000,
@@ -362,12 +372,6 @@
    "title": "DOLLAR DU ROUET",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc01xTm5xcmY1UDBRMWVsNjVaOG5fcEw0NWdfbGtVQ1FOVzlXaUtlSlVNQ3BZMHl2RG0yMXpIdG93amVCTEpMZTE0TkFOeldyUG9jNGJ2WXZvX2ZwYm5nVnNuRldUREtiNFdaXzUtejk2cVpZTGktU3E1NWNBemRIY0hLY0FZRkJJRV9tcTV3?oc=5",
    "date": 1638219444000,
-   "source": "ifce"
-  },
-  {
-   "title": "Élaborer une ration alimentaire",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BQmlsdGJLX1ZEYzZjX0V4NDk1TG9QeEFMQ1hqaTNaU0oyUUlLdEpySDFsTTE2SjhVei14QzVTUUp2WHRIWXQ2SWFRQjdZaEhIcUZ3NDFVb0VhOS1nX1BGTy0tRTdybld6V1hqYUJyUQ?oc=5",
-   "date": 1599739337000,
    "source": "ifce"
   },
   {
@@ -404,12 +408,6 @@
    "title": "Tous les cours",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15WkdvcjdOU1JFcU0xeG1zbTdqQ01JWXdKN0JlWEdPNmlYR2c0Uy1idXJwTzU4dmNhU2ZUblZZYlNjVUZSSUlvOE5vaG9oekhITVRxUWVDdzQ4cGlRaGQ5aUZqUQ?oc=5",
    "date": 1574219815000,
-   "source": "ffe"
-  },
-  {
-   "title": "Accueil | Campus FFE",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jSldkVGUtb2xNVTNlNVFxaE1oQ2lkcTN4RUIwYXRwdW9lTlp5Rm41dEZoQTFSNUtmMVdJ?oc=5",
-   "date": 1574075379000,
    "source": "ffe"
   },
   {
@@ -458,6 +456,12 @@
    "title": "IFCE - Institut français du cheval et de l'équitation",
    "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTFBYYzZiSE01VVdVNjVxRVhmd2JraF9kalV2QTc3SDQzZGhkUzFGOG13akZlSUtNenc?oc=5",
    "date": 1460879627000,
+   "source": "ifce"
+  },
+  {
+   "title": "Registre d'élevage chez les équidés",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcjNFLUU3MDVJT0V4MVc4OFlQUlppT2tZTGdhaThHLWVQRmxkQkdBSEFZd3NjUDZmQjQtQW40Vl9Wd0RlcE5mSjNTWnZHV0xqMXEwRTlteU52VjFEWldlV2VOQjZJVlYtbWlPemVZSlZYTnlpeWt2TzFnUFRjMGR5QlhrRDE?oc=5",
+   "date": 1460876366000,
    "source": "ifce"
   },
   {
