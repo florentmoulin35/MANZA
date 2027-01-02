@@ -1,11 +1,17 @@
 {
- "updated": "2027-01-01T22:17:30.299Z",
+ "updated": "2027-01-02T06:30:17.335Z",
  "failed": [],
  "items": [
   {
    "title": "Abonnements",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jMm9aOUJvQ0RsWHI4VFNDYnhLdTdhQ3VXN3dVNi1ieFIzYW5RMGlLemFnLWZXRVBLb1ZaOUVnbnlpd0FqNk5kOXllbDQ3MmZwQ2JOVkYtS1ozUE0?oc=5",
-   "date": 1798826697000,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aZ043NWJCRWdzcVJmdlRHX0FGSW14UmtyZkVhaW1IZnpQSzdmaWpfWU85dWpyVmRtZV9YZDFPMUl2NGFnSnBwR0pTSWZNWnRkRlZ0em1PWGlaXzg?oc=5",
+   "date": 1798857374000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Steve Guerdat : “Je suis ravi d’avoir assuré mon ticket pour la finale de la Coupe du monde”",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRlp2emVGNlpXT2poV1BXNHVIYjRaVmM4MU1wY3VxeEE1YWl3eE1peXRLZ19VNC1hdzZRZTE4NW9WajJNTmF5VlNOdFJ1THE1c01jZ0FURkQzWVlsVGI4S0U1X0U1Vk5zZDNZajZ3ZUo2UTNVX3NkbHB3T3dBdnZfR0NNN3dYV0FNdWJkNE1NVEpJT0NnUmdQRGdMUzFYbDJFSmtzeVk3enZRUzlEbk1fVlRDdXg3ZVBjMTQ2c1JfaXg4Q2hYemc?oc=5",
+   "date": 1798661686000,
    "source": "grandprix"
   },
   {
@@ -31,12 +37,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTDFybDNiSldTWWNHYlJSOF9FUXdHbDJCdGtFNHdvUER1UHgtSnVtVGhyUGN1WWJlNHBuOThhNFNYaEM0anY1cG5CTFk2X0xCdXhPN2Z4ZHlOY1M4ckNzSEZkVG1odEUtLWN4djViaE5jeUNFdkdXeGI1S25CRnBWT2tpUDk1R2g0dDZzZFF1c2RCYllxbmgxaG50ZVFRZjFRTi1jZFcyZVJKRG5iMm84SmJrdXd2QWduU1dFT3FheGtSV1FoVnNYMWYtcE1zQTM0YlV5bGlWV3RUMzVUZlpiTmdfYmxBV19XRHc?oc=5",
    "date": 1798039946000,
    "source": "ffe"
-  },
-  {
-   "title": "Nouvelles offres d'abonnement : GRANDPRIX Magazine x CWD et GRANDPRIX.tv x Butet",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlJjckh2MzQ2aHpibmZ2WFZoMGFHRzdaV2h3cEFWUklIVm12UU9uOHRNNVZaYXhReW5UUkNCWjZwWXpLRHdic1NadjZPMVR4RER3MldnZ2g2VlQ2QlpXUDZrTnhxU1ZNYmdSOGxFRFNiUEVYRnZHNXpRLUhRX0dYWVd0WGNPTkhYT1VkZ3hyZHpPeEtkTm5IQjVMZUVVV3lZX1dwRUJBYnRHckU0Vlg0OFlR?oc=5",
-   "date": 1798012800000,
-   "source": "grandprix"
   },
   {
    "title": "Ludo Philippaerts est dans Riders Club, présenté par Kamel Boudra",
@@ -66,6 +66,12 @@
    "title": "Pierre Crampon, l’homme qui pense cheval",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Lb3NYQ1BDWTRtR1o0c1ZwMktzMEY5cEFVVi1FN3VZTk5NTmRmanJMazdqaGdnSW81OE9UVVNSU2J0NEdVNHN0N1NBQjBzdUdfdFFPSU9tLW1mOGJTZG81QkdaNG1lLWRwdEg4RU51djRiNEFORURfd3N6RHg?oc=5",
    "date": 1797235200000,
+   "source": "grandprix"
+  },
+  {
+   "title": "Jarnac, portrait d'un étalon pas comme les autres",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2N1VHp4VnVrbUNXRU5CZVV0UF9WLWFxdHBJUFdYYV82aklrUlZXc0xHOThyTUR2QWNPdG1qZW42OC00ZFkyRXRvMFFYaEpVOW9UdTdTZk5YNk9vUzFFdHVJajliWVZ5ZzdleFpPcTBuZUdMd1B1bE1vT09zVTdyM0VHdTI1QURf?oc=5",
+   "date": 1796976000000,
    "source": "grandprix"
   },
   {
@@ -151,12 +157,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtVTgwaXhVcklhMjFEYTY3RjU0MTFybzkzVUhmenp1OW0xWUY1c1ZFbnY4T3NFTTJqR09PanNRTXBmM2hzcDZ2b0FCQ3N2aTBGajhWSzNZYXlZRWN2WlpXMGtaZGdXNHFaS2dJTVdwOWtsOU82bW1ab2xn?oc=5",
    "date": 1793343600000,
    "source": "eperon"
-  },
-  {
-   "title": "GRANDPRIX lance son sondage lectorat: donnez votre avis et tentez de gagner un an d'abonnement",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xyZXEwazdoX3VuOEg5UWlQRlp3NUNMMmtEc2RURm5USUxGTVZNWXhpdDVudTNVWXh3b0o0MU1VOEdTcEIzUVNmNjRZY0h3bUpMRU1YZW1MaU04ZHlNbjluRjhnRnBYbTREUXNiZDE3Q2ZPU0gwREQ2X3ZkRU0zQy11aGE5YUQ1ZkF3blNYSjNzYXpGTWtEYWNLaG9QQVhHWUFQUDFkMGc0TTZnZ3NGaTd0eWxObWxiTUlhVkJDbkVQSF93?oc=5",
-   "date": 1791788400000,
-   "source": "grandprix"
   },
   {
    "title": "Championnat de France des Foals SF : la Finistérienne Quiesa Rose D Chaumes intraitable !",
@@ -279,6 +279,12 @@
    "source": "ifce"
   },
   {
+   "title": "L’Eperon revient !",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOOGpQVVlCNUJiSVAyVUpjaDNYRDg0Uy1vaDZ2YlhPZmpWQ0d4Z1I0aEZmMklJYmJWUXVzU1FtNE1fRkhzTUdMdmw4TG40cE53?oc=5",
+   "date": 1734508800000,
+   "source": "eperon"
+  },
+  {
    "title": "Le Pôle de formation IFCE – Cadre noir de Saumur",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDIteExjZlN6VlRnajBaT09mb3RFY0E4ZXFfbWxZY092Ql94Z1BFVGRBd0hSRXk3OXpoYU1FeXUwZ2JvUkJDMThCODF0aTNfYUFUZUk4NllEQmJ6UHkzbW9BMzFVZDhjYjJTMXg0UENENGQxZUJoMDhSZGc1S2pmWXBWLS01RDVrcEpxTHA4bkpqYng5U0FEX3NPMlFTMjJqZGxEUU5ZUEJFSG9ZZnJkRkdB?oc=5",
    "date": 1702917740000,
@@ -306,12 +312,6 @@
    "title": "Mentions légales",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rSlVtbXdDaE1NZFUxVWJha2hsOGV2aG95RmxkNU5oZ0ZnaVQ2UmNscUJNNHlTcVpXNXhUN0Q0NVFpZE1VTlctZ1g4U0FrV2R3V2c?oc=5",
    "date": 1693384204000,
-   "source": "eperon"
-  },
-  {
-   "title": "Articles",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6bllRbGMxSUd4WUNTNWQycFoxT1RNQndYUFc2VTgxOFY0aldLdS0ta3dZdzdOdTM0S1k4WXgyRzM2M0N5aDVV?oc=5",
-   "date": 1693384190000,
    "source": "eperon"
   },
   {
@@ -405,6 +405,12 @@
    "source": "ffe"
   },
   {
+   "title": "Rechercher un cheval",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pSXpsSTRreHVYTENRQ3dIdU5iM3M0M0tIY0FqMmt0c2tfMHN1SnNZbTNpZTBLbWhveUZSOXB0YzhtX05yck9scFd1eFd6S1RWckZVUkJ3?oc=5",
+   "date": 1543322421000,
+   "source": "ifce"
+  },
+  {
    "title": "Accueil - L'Eperon",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1McVpPY3RfSEdCeHd0X0ZKb1NaRlBSTkQ2Q1JiSWhWNGVUQ2MwSEFSdXllSmROakxRMkRZ?oc=5",
    "date": 1537209310000,
@@ -459,16 +465,22 @@
    "source": "ifce"
   },
   {
-   "title": "Le Cadre noir de Saumur - Site officiel",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YSmRCcXFVNmVXbEpVZ2ZxZ2xJb2V6aWlKY0UtdWFCMlZ6NFlmQl9pS0ZwMjZxM1I1UXFoT0N2WDhrTWtxTUE?oc=5",
-   "date": 1460836686000,
-   "source": "ifce"
-  },
-  {
    "title": "Les Top annonces",
    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBRWlBYS0d1N0lKYllIeUFXMG0xMV9KQU50ckZEelFGUm9ydmJjeGtBR0hPczcwMTdWSVItZ3dn?oc=5",
    "date": 1417528049000,
    "source": "ffe"
+  },
+  {
+   "title": "Nouvelles offres d'abonnement : GRANDPRIX Magazine x CWD et GRANDPRIX.tv x Butet",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlJjckh2MzQ2aHpibmZ2WFZoMGFHRzdaV2h3cEFWUklIVm12UU9uOHRNNVZaYXhReW5UUkNCWjZwWXpLRHdic1NadjZPMVR4RER3MldnZ2g2VlQ2QlpXUDZrTnhxU1ZNYmdSOGxFRFNiUEVYRnZHNXpRLUhRX0dYWVd0WGNPTkhYT1VkZ3hyZHpPeEtkTm5IQjVMZUVVV3lZX1dwRUJBYnRHckU0Vlg0OFlR?oc=5",
+   "date": 0,
+   "source": "grandprix"
+  },
+  {
+   "title": "GRANDPRIX lance son sondage lectorat: donnez votre avis et tentez de gagner un an d'abonnement",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xyZXEwazdoX3VuOEg5UWlQRlp3NUNMMmtEc2RURm5USUxGTVZNWXhpdDVudTNVWXh3b0o0MU1VOEdTcEIzUVNmNjRZY0h3bUpMRU1YZW1MaU04ZHlNbjluRjhnRnBYbTREUXNiZDE3Q2ZPU0gwREQ2X3ZkRU0zQy11aGE5YUQ1ZkF3blNYSjNzYXpGTWtEYWNLaG9QQVhHWUFQUDFkMGc0TTZnZ3NGaTd0eWxObWxiTUlhVkJDbkVQSF93?oc=5",
+   "date": 0,
+   "source": "grandprix"
   }
  ]
 }
